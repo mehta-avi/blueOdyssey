@@ -3,13 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Blue Odyssey</title>
-<meta name="description" content="Blue Odyssey joins your team, finds what is slowing the business down, and builds the systems that fix it.">
-<meta name="theme-color" content="#899ba9">
+<title>Blue Odyssey | AI, Business Growth &amp; Operational Transformation for SMEs</title>
+<meta name="description" content="Grow revenue, reduce operational inefficiencies and implement AI with Blue Odyssey. Enterprise-level business solutions designed for small and medium-sized businesses.">
+<meta name="theme-color" content="#536b7b">
+<!-- TODO(domain): once the custom domain is live, add <link rel="canonical"> and absolute og:url / og:image. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Blue Odyssey">
+<meta property="og:title" content="Blue Odyssey | Scale your business, not your overhead.">
+<meta property="og:description" content="Grow revenue, improve operational efficiency and implement AI and technology, without the cost of building extensive in-house teams.">
+<meta property="og:image" content="assets/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/hedvig-serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/hedvig-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Blue Odyssey",
+  "slogan": "Scale your business, not your overhead.",
+  "description": "Blue Odyssey helps growing businesses increase revenue, improve operational efficiency and implement AI and technology, without the cost of building extensive in-house teams.",
+  "knowsAbout": ["Business growth and marketing", "Operational efficiency and automation", "AI and technology implementation", "Business intelligence and reporting"]
+}
+</script>
+<!-- TODO(analytics): add the analytics snippet here (e.g. Plausible or GA4). main.js sends conversion
+     events to window.plausible and/or window.dataLayer when either is present. See README. -->
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -20,104 +39,369 @@
     Blue Odyssey
   </a>
   <nav id="nav" aria-label="Main">
-    <a href="#help">Where we help</a>
-    <a href="#beliefs">What we believe</a>
-    <a href="#work">How we work</a>
-    <a href="#questions">Questions</a>
+    <a href="#solutions">Solutions</a>
+    <a href="#approach">Our Approach</a>
+    <a href="#examples">Examples</a>
+    <a href="#faq">FAQ</a>
   </nav>
-  <a class="talk" href="#contact">Start a conversation</a>
+  <a class="talk" href="#contact" data-track="cta" data-cta="header">Book a Growth Assessment</a>
   <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
 </header>
 
 <main id="main">
 
+<!-- 1. Hero -->
 <section class="hero">
   <div class="scene"><img src="assets/hero.jpg" alt="" width="2880" height="1800" fetchpriority="high"><canvas aria-hidden="true"></canvas></div>
   <div class="hero-text">
-    <h1>Run like a company <br>ten times your size.</h1>
+    <p class="eyebrow">Growth and business transformation for small and medium-sized businesses</p>
+    <h1>Scale your business, <br>not your overhead.</h1>
     <div>
-      <p>We join your team, find what is slowing the business down, and build the systems that fix it.</p>
-      <p class="actions"><a class="button" href="#contact">Start a conversation</a><a class="line" href="#help">See where we help</a></p>
+      <p>Blue Odyssey helps growing businesses increase revenue, improve operational efficiency and implement AI and technology, without the cost of building extensive in-house teams.</p>
+      <p class="actions"><a class="button" href="#contact" data-track="cta" data-cta="hero">Book a Growth Assessment</a><a class="line" href="#solutions">Explore our solutions</a></p>
+      <ul class="outcomes" aria-label="What we help you achieve">
+        <li>Increase revenue</li>
+        <li>Improve margins</li>
+        <li>Scale efficiently</li>
+      </ul>
     </div>
   </div>
 </section>
 
-<section class="vision wrap">
-  <h2>The biggest companies have whole departments making sure nothing slips. Most businesses have a few good people doing their best.</h2>
+<!-- 2. The enterprise advantage -->
+<section class="vision wrap" id="advantage">
+  <h2>Big ambitions shouldn’t require big budgets.</h2>
   <div class="vision-text">
-    <p>We think that gap can close. With modern AI and well-made systems, a business of any size can work with the efficiency and intelligence of a large enterprise, without the cost, the complexity or the headcount.</p>
-    <p>Blue Odyssey is a small team that works inside yours. We don’t hand over a report and wish you luck. We stay until the thing works.</p>
+    <p>For decades, large enterprises have had an advantage: dedicated marketing teams, advanced technology, sophisticated systems and access to specialized expertise. AI and modern technology are changing that equation.</p>
+    <p>Growing businesses can now access capabilities that were once reserved for large corporations. The challenge is knowing what to implement, how to integrate it and how to turn it into measurable business value.</p>
+    <p class="lead"><strong>That’s where Blue Odyssey comes in.</strong> We identify the barriers holding your business back and implement the strategies, systems and technologies that help you grow more profitably.</p>
   </div>
 </section>
 
-<section class="help" id="help">
+<!-- 3. Business challenges -->
+<section class="help" id="challenges">
   <div class="wrap">
     <div class="head">
-      <h2>Where does it feel stuck?</h2>
-      <p>Pick the one that sounds most like your week. If yours isn’t here, it’s probably still something we can fix.</p>
+      <h2>What’s preventing your business from reaching its full potential?</h2>
+      <p>Growth is rarely limited by ambition. It is limited by systems, resources, visibility and execution. We identify where those limitations exist and build practical solutions to remove them.</p>
     </div>
-    <div class="picker">
-      <div class="areas" role="tablist" aria-label="Areas of the business"></div>
-      <div class="story" id="story" role="tabpanel" tabindex="0"></div>
+
+    <div class="problems">
+      <div>
+        <h3>Growth and marketing</h3>
+        <ul>
+          <li>Inconsistent lead generation</li>
+          <li>Marketing spend without clear returns</li>
+          <li>Missed enquiries and slow follow-up</li>
+          <li>Low conversion rates</li>
+          <li>Weak customer retention</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Operations and efficiency</h3>
+        <ul>
+          <li>Repetitive manual work</li>
+          <li>Disconnected systems and spreadsheets</li>
+          <li>Dependence on the owner or key employees</li>
+          <li>Slow quotations, invoicing or approvals</li>
+          <li>Quality that slips as the business grows</li>
+        </ul>
+      </div>
+      <div>
+        <h3>AI and technology</h3>
+        <ul>
+          <li>Uncertainty about where AI is useful</li>
+          <li>Too many tools and subscriptions</li>
+          <li>Software that does not communicate</li>
+          <li>No internal technical expertise</li>
+          <li>Experiments that never become reliable workflows</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Data and decision-making</h3>
+        <ul>
+          <li>Reports that are late or incomplete</li>
+          <li>No unified view of performance</li>
+          <li>Decisions based on intuition alone</li>
+          <li>Unclear customer or product profitability</li>
+          <li>Problems identified too late</li>
+        </ul>
+      </div>
     </div>
-    <p class="note">These are illustrations of the kind of work we do, not client stories.</p>
+
+    <div class="scenarios">
+      <div class="scenarios-head">
+        <h3>How it plays out, and what we change</h3>
+        <p>Choose a situation to see the business impact, the intervention we would make and how progress is measured.</p>
+      </div>
+      <div class="picker">
+        <div class="areas" role="tablist" aria-label="Business situations"></div>
+        <div class="story" id="story" role="tabpanel" tabindex="0"></div>
+      </div>
+      <p class="note">These are illustrations of the kind of work we do, not client stories. Every business is different, and we start by finding out which of these actually apply to yours.</p>
+    </div>
   </div>
 </section>
 
+<!-- 4. Our solutions -->
+<section class="solutions" id="solutions">
+  <div class="wrap">
+    <div class="head">
+      <h2>Four ways we help businesses grow</h2>
+      <p>One partner across strategy, marketing, operations, technology and data, so the pieces are designed to work together.</p>
+    </div>
+    <div class="pillars">
+      <article class="pillar" id="growth">
+        <p class="num">01</p>
+        <h3>Business Growth &amp; Marketing</h3>
+        <p class="pitch">Make every marketing investment work harder.</p>
+        <p>We combine strategy, technology and AI to build measurable growth systems that help you acquire, engage and retain customers more effectively.</p>
+        <ul>
+          <li>Lead-generation strategy and targeted campaigns</li>
+          <li>CRM workflows and follow-up automation</li>
+          <li>Website and conversion optimization</li>
+          <li>Lifecycle and retention marketing</li>
+          <li>Pipeline and campaign performance dashboards</li>
+        </ul>
+        <a class="line" href="services/growth-marketing.html">Business growth &amp; marketing in detail</a>
+      </article>
+      <article class="pillar" id="operations">
+        <p class="num">02</p>
+        <h3>Operations &amp; Business Efficiency</h3>
+        <p class="pitch">Growth shouldn’t create more complexity.</p>
+        <p>We design and implement business systems that simplify operations, reduce inefficiencies and create the infrastructure required for sustainable growth.</p>
+        <ul>
+          <li>Workflow automation</li>
+          <li>Process standardization and digital SOPs</li>
+          <li>System integration and centralized data</li>
+          <li>Quotation, invoicing and receivables workflows</li>
+          <li>KPI dashboards and task ownership</li>
+        </ul>
+        <a class="line" href="services/operations.html">Operations &amp; efficiency in detail</a>
+      </article>
+      <article class="pillar" id="ai">
+        <p class="num">03</p>
+        <h3>AI &amp; Technology Implementation</h3>
+        <p class="pitch">AI is only valuable when it creates business value.</p>
+        <p>The challenge is no longer access to AI. It is knowing where to apply it, how to integrate it and how to turn its potential into measurable results.</p>
+        <ul>
+          <li>AI opportunity assessment</li>
+          <li>Technology evaluation and consolidation</li>
+          <li>Business-specific AI assistants with human oversight</li>
+          <li>Document automation and knowledge systems</li>
+          <li>Training and adoption programs</li>
+        </ul>
+        <a class="line" href="services/ai-technology.html">AI &amp; technology in detail</a>
+      </article>
+      <article class="pillar" id="intelligence">
+        <p class="num">04</p>
+        <h3>Business Intelligence &amp; Decision-Making</h3>
+        <p class="pitch">Know more. Decide better.</p>
+        <p>Connected information, automated reporting and actionable insight, so you identify opportunities earlier and manage risks with greater confidence.</p>
+        <ul>
+          <li>Executive dashboards</li>
+          <li>Automated reporting</li>
+          <li>Customer and margin profitability analysis</li>
+          <li>Sales forecasting</li>
+          <li>Proactive alerts and monitoring</li>
+        </ul>
+        <a class="line" href="services/business-intelligence.html">Business intelligence in detail</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Value model: expertise without the overhead -->
+<section class="model wrap" id="model">
+  <div class="model-text">
+    <h2>Expertise without the overhead.</h2>
+    <p>Building dedicated marketing, technology and operational teams can be expensive, complex and time-consuming. Blue Odyssey gives growing businesses access to specialized expertise through one integrated partner.</p>
+    <p>Invest in the capabilities your business needs, when it needs them, without carrying the full cost of building them internally.</p>
+  </div>
+  <table class="compare">
+    <caption class="visually-hidden">Traditional in-house model compared with the Blue Odyssey model</caption>
+    <thead><tr><th scope="col">Traditional in-house model</th><th scope="col">Blue Odyssey model</th></tr></thead>
+    <tbody>
+      <tr><td>Hire multiple specialists</td><td>One integrated implementation partner</td></tr>
+      <tr><td>Salaries and fixed overhead</td><td>Project-based or agreed ongoing engagement</td></tr>
+      <tr><td>Recruitment and training</td><td>Access to relevant expertise</td></tr>
+      <tr><td>Multiple vendors to coordinate</td><td>Coordinated delivery</td></tr>
+      <tr><td>Build every capability internally</td><td>Invest in the capabilities required</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- Manifesto: kept short, after the solutions -->
 <section class="beliefs" id="beliefs">
   <div class="wrap">
-    <h2>What we believe a good business looks like</h2>
+    <h2>We believe businesses should be built to scale, not built to survive.</h2>
     <ul>
-      <li><span>Businesses should run on</span> <strong>systems,</strong> <em>not individuals.</em></li>
+      <li><span>Revenue should be</span> <strong>measurable,</strong> <em>not assumed.</em></li>
+      <li><span>Operations should be</span> <strong>systematic,</strong> <em>not improvised.</em></li>
       <li><span>Information should be</span> <strong>connected,</strong> <em>not scattered.</em></li>
-      <li><span>Productivity should be measured by</span> <strong>outcomes,</strong> <em>not hours.</em></li>
-      <li><span>Businesses should</span> <strong>anticipate problems,</strong> <em>not react to them.</em></li>
-      <li><span>Efficiency should be</span> <strong>accessible,</strong> <em>not expensive.</em></li>
-      <li><span>Customer acquisition should be</span> <strong>predictable,</strong> <em>not experimental.</em></li>
-      <li><span>Marketing should generate</span> <strong>revenue,</strong> <em>not just visibility.</em></li>
-      <li><span>Personalization should be</span> <strong>scalable,</strong> <em>not a luxury.</em></li>
+      <li><span>Technology should create</span> <strong>leverage,</strong> <em>not complexity.</em></li>
     </ul>
+    <p class="coda">The capabilities required to build an exceptional business should not be limited to those with exceptional budgets.</p>
   </div>
 </section>
 
-<section class="work" id="work">
+<!-- 5. Interactive assessment + cost-of-inefficiency calculator -->
+<section class="assess" id="assessment">
+  <div class="wrap">
+    <div class="head">
+      <h2>Where are your biggest opportunities?</h2>
+      <p>Two quick tools to help you think it through before we speak. Nothing you enter here is sent anywhere.</p>
+    </div>
+    <div class="tools">
+      <form class="tool" id="quiz" aria-labelledby="quiz-title">
+        <h3 id="quiz-title">Business Growth &amp; Efficiency Assessment</h3>
+        <fieldset>
+          <legend>Which of these feel familiar? Choose all that apply.</legend>
+          <label><input type="checkbox" name="challenge" value="sales"> Inconsistent sales and lead generation</label>
+          <label><input type="checkbox" name="challenge" value="marketing"> Marketing spend without clear returns</label>
+          <label><input type="checkbox" name="challenge" value="manual"> Too much manual and repetitive work</label>
+          <label><input type="checkbox" name="challenge" value="ai"> Difficulty implementing AI</label>
+          <label><input type="checkbox" name="challenge" value="visibility"> Limited business performance visibility</label>
+          <label><input type="checkbox" name="challenge" value="people"> Dependence on key employees</label>
+          <label><input type="checkbox" name="challenge" value="costs"> Increasing operating costs</label>
+          <label><input type="checkbox" name="challenge" value="scaling"> Difficulty scaling the business</label>
+        </fieldset>
+        <button class="button" type="submit">See where to start</button>
+        <div class="result" id="quiz-result" aria-live="polite"></div>
+        <p class="fine">A preliminary pointer, not a professional diagnosis. A Growth Assessment conversation is where we look at your business properly.</p>
+      </form>
+
+      <form class="tool" id="calc" aria-labelledby="calc-title">
+        <h3 id="calc-title">What is repetitive work costing you?</h3>
+        <div class="fields">
+          <label>People affected<input type="number" name="people" min="1" max="10000" step="1" value="5" inputmode="numeric"></label>
+          <label>Hours of repetitive work per person, per week<input type="number" name="hours" min="0" max="60" step="0.5" value="6" inputmode="decimal"></label>
+          <label>Average total cost per employee hour<input type="number" name="rate" min="0" max="1000" step="1" value="35" inputmode="decimal"></label>
+          <label>Share of that time that could be recovered (%)<input type="number" name="share" min="0" max="100" step="5" value="30" inputmode="numeric"></label>
+        </div>
+        <dl class="figures" aria-live="polite">
+          <div><dt>Hours a year on repetitive work</dt><dd id="calc-hours">0</dd></div>
+          <div><dt>Labor value of that work</dt><dd id="calc-value">0</dd></div>
+          <div><dt>Illustrative productivity value recovered</dt><dd id="calc-recovered">0</dd></div>
+        </dl>
+        <p class="fine">Illustrative estimate only. Recovered time is not necessarily a cash saving. Actual benefits depend on implementation, employee adoption, process changes and associated costs.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Implementation example (demonstration, not a client story) -->
+<section class="examples" id="examples">
+  <div class="wrap">
+    <div class="head">
+      <h2>What implementation looks like</h2>
+      <p>A demonstration of how a small manufacturer’s order-to-cash workflow could run once its systems are connected. It is an example we use to explain our work, not a client case study.</p>
+    </div>
+    <ol class="flow">
+      <li><h3>Incoming orders</h3><p class="was">Orders arrive by email and phone and are re-typed into a spreadsheet.</p><p class="now-is">Orders are captured once, checked automatically and logged in a single system.</p></li>
+      <li><h3>Quotation</h3><p class="was">Quotes are built by hand from old files and take days.</p><p class="now-is">A quotation workflow drafts prices from current costs for a person to approve.</p></li>
+      <li><h3>Production tracking</h3><p class="was">Status lives on a whiteboard and in one supervisor’s head.</p><p class="now-is">Each job’s stage is visible to the whole team, with delays flagged early.</p></li>
+      <li><h3>Inventory</h3><p class="was">Stock is counted when something runs out.</p><p class="now-is">Stock levels update as jobs consume materials, with reorder alerts.</p></li>
+      <li><h3>Customer updates</h3><p class="was">Customers call to ask where their order is.</p><p class="now-is">Customers receive updates at each milestone, written in your tone.</p></li>
+      <li><h3>Invoicing and receivables</h3><p class="was">Invoices go out late; overdue payments are chased when someone remembers.</p><p class="now-is">Invoices are drafted when a job ships; overdue accounts are followed up on schedule.</p></li>
+    </ol>
+    <p class="measure"><strong>How we would measure it:</strong> quote turnaround time, on-time delivery rate, days sales outstanding and hours of manual data entry per week.</p>
+    <!-- TODO(proof): add verified case studies here once pilot projects are complete and clients approve.
+         Template: client and context, challenge, intervention, implementation, outcome (baseline, timeframe,
+         measurement method), approved testimonial. Label preliminary results as preliminary. -->
+  </div>
+</section>
+
+<!-- 7 + 8. Why Blue Odyssey and methodology -->
+<section class="work" id="approach">
   <figure><img src="assets/passage.jpg" alt="" width="1400" height="1800" loading="lazy"></figure>
   <div class="work-text">
-    <h2>We work beside you, not from a distance</h2>
-    <p class="intro">You may hear this called “forward deployed”. It simply means our people sit with your people, and build where the work happens.</p>
+    <h2>From strategy to implementation.</h2>
+    <p class="intro">We don’t just advise on transformation. We help implement it. Our people work alongside yours, with a structured methodology that keeps scope, cost and results clear from the start.</p>
     <ol>
-      <li><h3>We listen</h3><p>We spend time with the people who do the work, from the front desk to the founder, and watch how a normal day really goes.</p><p class="get">You get a clear picture of what is slowing you down, and what each problem costs.</p></li>
-      <li><h3>We choose together</h3><p>We rank what we found by what it’s worth to fix. You decide where to begin. We usually suggest one thing, done properly.</p><p class="get">You get a short plan in plain English, with the price on it.</p></li>
-      <li><h3>We build</h3><p>We make the system and connect it to the tools you already use. Your team tries it early and tells us what’s wrong with it.</p><p class="get">You get something working, used by real people on real work.</p></li>
-      <li><h3>We make it yours</h3><p>We train your team, write everything down, and check the results against what we set out to do.</p><p class="get">You get a system that keeps running, with or without us.</p></li>
+      <li><h3><span>01</span> Discover &amp; Diagnose</h3><p>We analyze operations, marketing, technology and workflows to identify bottlenecks, inefficiencies and growth opportunities.</p><p class="get">Deliverable: business opportunity and inefficiency assessment.</p></li>
+      <li><h3><span>02</span> Prioritize &amp; Strategize</h3><p>We build a roadmap based on potential business impact, implementation complexity and return on investment.</p><p class="get">Deliverable: prioritized implementation roadmap and project scope, with the price on it.</p></li>
+      <li><h3><span>03</span> Build &amp; Integrate</h3><p>We implement the selected technology, AI, automation and process changes within your existing operations, and test them with your team.</p><p class="get">Deliverable: tested, integrated solutions.</p></li>
+      <li><h3><span>04</span> Measure &amp; Optimize</h3><p>We train your team, evaluate performance and refine the systems against the business objectives we agreed at the start.</p><p class="get">Deliverable: performance measurement, documentation and knowledge transfer.</p></li>
     </ol>
+    <div class="principles">
+      <h3>How every engagement works</h3>
+      <ul>
+        <li>Scope and success measures agreed before work begins</li>
+        <li>Realistic timelines, with dependencies and your responsibilities set out</li>
+        <li>Software and third-party costs explained up front</li>
+        <li>Testing and acceptance criteria for everything we deliver</li>
+        <li>Systems and workflows documented, with training and handover</li>
+        <li>Support and maintenance defined separately, only if you want it</li>
+      </ul>
+    </div>
   </div>
 </section>
 
-<section class="questions wrap" id="questions">
-  <h2>Fair questions</h2>
+<!-- 10. About the team.
+     TODO(team): add founders and leadership (names, photos, relevant professional experience)
+     and remove the hidden attribute. Do not publish until the content is real. -->
+<section class="team wrap" id="about" hidden>
+  <h2>Who you’ll work with</h2>
+</section>
+
+<!-- 11. FAQ -->
+<section class="questions wrap" id="faq">
+  <h2>Frequently Asked Questions</h2>
   <div>
-    <details open><summary>Do we need to be technical?</summary><p>No. You need to know your business, and you already do. We take care of the technology and explain every decision in words you’d use yourself.</p></details>
-    <details><summary>Is this about replacing our people with AI?</summary><p>It’s about taking the copying, chasing and re-typing off their desks. Judgment, relationships and care stay with your team. We use AI where it earns its place, and something simpler where it doesn’t.</p></details>
-    <details><summary>Will we have to change all our software?</summary><p>Rarely. Most of the time the tools are fine and the gaps between them are the problem. We start with what you have and only suggest a change when it clearly pays for itself.</p></details>
-    <details><summary>Do you work with businesses like ours?</summary><p>We work with businesses in any field. Late follow-ups, scattered information and work that depends on one person look much the same in a clinic, a workshop or an agency. You bring the knowledge of the trade, and we learn the rest by being there.</p></details>
-    <details><summary>Are we too small for this?</summary><p>If a few people are holding everything together, you’re the right size. In a small business, every freed-up hour goes straight back to customers.</p></details>
+    <details open><summary>We know AI is important, but we don’t know where to start. Can you help?</summary><p>Absolutely. We begin by understanding your business objectives and identifying where technology can deliver meaningful value. You do not need prior technical knowledge or an existing AI strategy.</p></details>
+    <details><summary>How much does it cost to work with Blue Odyssey?</summary><p>Every business has different needs. Projects are scoped around the opportunity, complexity and expected commercial value, and you see the price before any work begins. We prioritize high-impact solutions that align with your resources and growth objectives.</p></details>
+    <details><summary>How do you measure return on investment?</summary><p>We establish relevant performance indicators before implementation, such as revenue conversion, operating costs, processing time, customer retention or employee productivity, and assess progress against those indicators.</p></details>
+    <details><summary>Do you only advise, or do you also implement?</summary><p>Our approach goes beyond recommendations. We work with your team to design, build, integrate and implement the agreed solutions.</p></details>
+    <details><summary>Will we need to replace our existing software?</summary><p>Not necessarily. We prioritize integrating and improving your existing technology wherever it makes commercial sense.</p></details>
+    <details><summary>Is AI intended to replace our employees?</summary><p>Our focus is on strengthening your team’s capabilities by reducing repetitive tasks and giving employees better tools, information and processes.</p></details>
+    <details><summary>Do we need to commit to a complete business transformation?</summary><p>No. We recommend beginning with a clearly defined opportunity and expanding as the value of each implementation becomes evident.</p></details>
+    <details><summary>What happens once the project is completed?</summary><p>We provide agreed documentation, training and handover so your team can manage the implemented solution. Ongoing support can be arranged where required.</p></details>
+    <!-- TODO(policy): add once policies are established — typical project length, ownership of what we build,
+         what happens to your data, privacy and security approach, third-party subscriptions, ongoing support,
+         working with existing technology providers. Do not make claims the company cannot support. -->
   </div>
 </section>
 
+<!-- 12. Final CTA -->
 <section class="contact" id="contact">
   <div class="wrap">
     <div class="contact-text">
-      <h2>Tell us what’s slowing you&nbsp;down</h2>
-      <p>A few lines is plenty. We’ll read it ourselves, then suggest a time to talk. If we’re not the right fit, we’ll say so.</p>
+      <h2>Discover what your business could become.</h2>
+      <p>Let’s identify where your business is losing time, revenue and growth potential, and explore practical ways to unlock it.</p>
+      <!-- TODO(offer): state clearly whether the Growth Assessment is free, or its scope and price if paid. -->
+      <h3>What happens next</h3>
+      <ol class="next">
+        <li>We read your enquiry ourselves and reply by email.</li>
+        <li>We arrange an initial conversation about your goals, constraints and priorities.</li>
+        <li>If there is a good fit, we prepare a scoped proposal. If not, we’ll say so.</li>
+      </ol>
+      <!-- Set data-booking-url to a scheduling page (e.g. Cal.com or Calendly) to show a booking link. -->
+      <p class="booking" id="booking" data-booking-url="" hidden><a class="line" href="#" data-track="booking">Prefer to pick a time now? Book directly</a></p>
     </div>
-    <!-- Set data-endpoint to your form service URL to start receiving messages. -->
+    <!-- Set data-endpoint to your form service URL to start receiving enquiries. -->
     <form id="form" data-endpoint="" novalidate>
-      <div><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
-      <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
-      <div class="wide"><label for="company">Business name</label><input id="company" name="company" autocomplete="organization"></div>
-      <div class="wide"><label for="message">What feels harder than it should?</label><textarea id="message" name="message" rows="3" required></textarea></div>
-      <div class="wide send"><button class="button" type="submit">Send it over</button><p id="status" role="status"></p></div>
+      <div><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required></div>
+      <div><label for="email">Business email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="company">Company name</label><input id="company" name="company" autocomplete="organization" required></div>
+      <div><label for="website">Company website <span class="opt">(optional)</span></label><input id="website" name="website" type="url" inputmode="url" autocomplete="url" placeholder="https://"></div>
+      <div class="wide"><label for="challenge">Primary business challenge</label>
+        <select id="challenge" name="challenge" required>
+          <option value="">Choose one</option>
+          <option>Inconsistent sales and lead generation</option>
+          <option>Marketing spend without clear returns</option>
+          <option>Too much manual and repetitive work</option>
+          <option>Difficulty implementing AI</option>
+          <option>Limited business performance visibility</option>
+          <option>Dependence on key employees</option>
+          <option>Increasing operating costs</option>
+          <option>Difficulty scaling the business</option>
+          <option>Something else</option>
+        </select>
+      </div>
+      <div class="wide"><label for="message">Additional information <span class="opt">(optional)</span></label><textarea id="message" name="message" rows="3"></textarea></div>
+      <div class="wide send"><button class="button" type="submit" data-cta="form">Book a Growth Assessment</button><p id="status" role="status"></p></div>
+      <p class="wide fine">Please don’t include financial or sensitive operational details at this stage. We use what you send only to respond to your enquiry. See our <a class="line" href="privacy.html">privacy policy</a>.</p>
     </form>
   </div>
 </section>
@@ -126,8 +410,9 @@
 
 <footer>
   <div class="wrap">
-    <p>Enterprise strength for every size of business.</p>
-    <nav aria-label="Footer"><a href="#help">Where we help</a><a href="#beliefs">What we believe</a><a href="#work">How we work</a><a href="#questions">Questions</a><a href="#contact">Contact</a></nav>
+    <p>Enterprise capabilities. Accessible expertise. Measurable impact.</p>
+    <nav aria-label="Footer"><a href="#solutions">Solutions</a><a href="#approach">Our Approach</a><a href="#examples">Examples</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="privacy.html">Privacy</a></nav>
+    <!-- TODO(contact): add a branded business email address and business contact details here. -->
     <p class="name" aria-hidden="true">Blue Odyssey</p>
     <p class="legal">© <span id="year">2026</span> Blue Odyssey</p>
   </div>
