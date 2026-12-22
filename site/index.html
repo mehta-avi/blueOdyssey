@@ -3,122 +3,112 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Blue Odyssey</title>
-<meta name="description" content="Blue Odyssey joins your team, finds what is slowing the business down, and builds the systems that fix it.">
-<meta name="theme-color" content="#899ba9">
+<title>Blue Odyssey | AI consultancy that builds what it recommends</title>
+<meta name="description" content="Blue Odyssey is an AI consultancy. We find where your business loses time and revenue, then build, integrate and hand over the AI and automation that fixes it.">
+<meta name="theme-color" content="#536b7b">
+<!-- TODO(domain): once the custom domain is live, add <link rel="canonical"> and absolute og:url / og:image. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Blue Odyssey">
+<meta property="og:title" content="Blue Odyssey | Put AI to work where your business loses time">
+<meta property="og:description" content="An AI consultancy that finds where time and revenue slip away, then builds and integrates the systems that fix it.">
+<meta property="og:image" content="assets/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/hedvig-serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/hedvig-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Blue Odyssey",
+  "slogan": "Scale your business, not your overhead.",
+  "description": "Blue Odyssey is an AI consultancy. It finds where a business loses time and revenue, then designs, builds and integrates the AI, automation and data systems that fix it.",
+  "knowsAbout": ["AI and technology implementation", "Business growth and marketing", "Operational efficiency and automation", "Business intelligence and reporting"]
+}
+</script>
+<!-- TODO(analytics): add the analytics snippet here (e.g. Plausible or GA4). main.js sends conversion
+     events to window.plausible and/or window.dataLayer when either is present. See README. -->
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top" id="top">
-  <a class="brand" href="#top">
+  <a class="brand" href="index.html">
     <svg viewBox="0 0 24 28" aria-hidden="true"><path d="M11 2C10 11 7 17 2 21c3-1 6-1 9 0zM13 0c5 8 8 14 9 21-3-1-6-1-9 0zM1 24c7 2 15 2 22 0-1 2-3 3.5-5 4H7c-3-.5-5-2-6-4z"/></svg>
     Blue Odyssey
   </a>
   <nav id="nav" aria-label="Main">
-    <a href="#help">Where we help</a>
-    <a href="#beliefs">What we believe</a>
-    <a href="#work">How we work</a>
-    <a href="#questions">Questions</a>
+    <a href="services/index.html">Services</a>
+    <a href="examples.html">Examples</a>
+    <a href="how-we-work.html">How we work</a>
+    <a href="how-we-work.html#faq">FAQ</a>
+    <a class="nav-cta" href="contact.html" data-track="cta" data-cta="home-menu">Book a Growth Assessment</a>
   </nav>
-  <a class="talk" href="#contact">Start a conversation</a>
+  <a class="talk" href="contact.html" data-track="cta" data-cta="home-header">Book a Growth Assessment</a>
   <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
 </header>
 
 <main id="main">
 
-<section class="hero">
-  <div class="scene"><img src="assets/hero.jpg" alt="" width="2880" height="1800" fetchpriority="high"><canvas aria-hidden="true"></canvas></div>
+<!-- Hero -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="scene">
+    <picture>
+      <source type="image/webp" srcset="assets/hero-1280.webp 1280w, assets/hero-1920.webp 1920w, assets/hero-2880.webp 2880w" sizes="(max-width: 760px) 380vw, 100vw">
+      <img src="assets/hero.jpg" alt="" width="2880" height="1800" fetchpriority="high">
+    </picture>
+    <canvas aria-hidden="true"></canvas>
+  </div>
   <div class="hero-text">
-    <h1>Run like a company <br>ten times your size.</h1>
-    <div>
-      <p>We join your team, find what is slowing the business down, and build the systems that fix it.</p>
-      <p class="actions"><a class="button" href="#contact">Start a conversation</a><a class="line" href="#help">See where we help</a></p>
-    </div>
+    <h1 id="hero-title">Put AI to work where you lose time.</h1>
+    <p class="hero-sub">An AI consultancy that finds where time and revenue slip away, then builds the systems that fix it.</p>
+    <p class="actions"><a class="button" href="contact.html" data-track="cta" data-cta="home-hero">Book a Growth Assessment</a></p>
   </div>
 </section>
 
-<section class="vision wrap">
-  <h2>The biggest companies have whole departments making sure nothing slips. Most businesses have a few good people doing their best.</h2>
-  <div class="vision-text">
-    <p>We think that gap can close. With modern AI and well-made systems, a business of any size can work with the efficiency and intelligence of a large enterprise, without the cost, the complexity or the headcount.</p>
-    <p>Blue Odyssey is a small team that works inside yours. We don’t hand over a report and wish you luck. We stay until the thing works.</p>
-  </div>
-</section>
-
-<section class="help" id="help">
+<!-- The one thing only the homepage says: implementation, priced first.
+     The steps, deliverables and commitments behind it live on how-we-work.html. -->
+<section class="promise" id="promise" aria-labelledby="promise-title">
   <div class="wrap">
-    <div class="head">
-      <h2>Where does it feel stuck?</h2>
-      <p>Pick the one that sounds most like your week. If yours isn’t here, it’s probably still something we can fix.</p>
-    </div>
-    <div class="picker">
-      <div class="areas" role="tablist" aria-label="Areas of the business"></div>
-      <div class="story" id="story" role="tabpanel" tabindex="0"></div>
-    </div>
-    <p class="note">These are illustrations of the kind of work we do, not client stories.</p>
+    <h2 id="promise-title">We build what we recommend.</h2>
+    <p>Then we test it, document it and hand it over. The price is agreed before work begins.</p>
   </div>
 </section>
 
-<section class="beliefs" id="beliefs">
+<!-- Three doors onward: each page's own painting, a name and a promise, never its content -->
+<section class="doors" id="explore" aria-labelledby="explore-title">
+  <h2 class="visually-hidden" id="explore-title">Explore</h2>
+  <ul class="wrap">
+    <li><a class="door" href="services/index.html" data-track="door" data-cta="home-door-services">
+      <picture>
+        <source type="image/webp" srcset="assets/page-services-m.webp">
+        <img src="assets/hero.jpg" alt="" width="780" height="1120" loading="lazy" decoding="async">
+      </picture>
+      <span class="door-text"><span class="door-name">Four services</span><span class="door-line">Where AI earns its place in your business.</span></span>
+    </a></li>
+    <li><a class="door" href="examples.html" data-track="door" data-cta="home-door-examples">
+      <picture>
+        <source type="image/webp" srcset="assets/page-examples-m.webp">
+        <img src="assets/morning.jpg" alt="" width="780" height="1120" loading="lazy" decoding="async">
+      </picture>
+      <span class="door-text"><span class="door-name">Worked examples</span><span class="door-line">Familiar moments, and how they could run instead.</span></span>
+    </a></li>
+    <li><a class="door" href="how-we-work.html" data-track="door" data-cta="home-door-how-we-work">
+      <picture>
+        <source type="image/webp" srcset="assets/page-work-m.webp">
+        <img src="assets/passage.jpg" alt="" width="780" height="1120" loading="lazy" decoding="async">
+      </picture>
+      <span class="door-text"><span class="door-name">How we work</span><span class="door-line">The course from first conversation to handover.</span></span>
+    </a></li>
+  </ul>
+</section>
+
+<section class="closing" aria-labelledby="closing-title">
   <div class="wrap">
-    <h2>What we believe a good business looks like</h2>
-    <ul>
-      <li><span>Businesses should run on</span> <strong>systems,</strong> <em>not individuals.</em></li>
-      <li><span>Information should be</span> <strong>connected,</strong> <em>not scattered.</em></li>
-      <li><span>Productivity should be measured by</span> <strong>outcomes,</strong> <em>not hours.</em></li>
-      <li><span>Businesses should</span> <strong>anticipate problems,</strong> <em>not react to them.</em></li>
-      <li><span>Efficiency should be</span> <strong>accessible,</strong> <em>not expensive.</em></li>
-      <li><span>Customer acquisition should be</span> <strong>predictable,</strong> <em>not experimental.</em></li>
-      <li><span>Marketing should generate</span> <strong>revenue,</strong> <em>not just visibility.</em></li>
-      <li><span>Personalization should be</span> <strong>scalable,</strong> <em>not a luxury.</em></li>
-    </ul>
-  </div>
-</section>
-
-<section class="work" id="work">
-  <figure><img src="assets/passage.jpg" alt="" width="1400" height="1800" loading="lazy"></figure>
-  <div class="work-text">
-    <h2>We work beside you, not from a distance</h2>
-    <p class="intro">You may hear this called “forward deployed”. It simply means our people sit with your people, and build where the work happens.</p>
-    <ol>
-      <li><h3>We listen</h3><p>We spend time with the people who do the work, from the front desk to the founder, and watch how a normal day really goes.</p><p class="get">You get a clear picture of what is slowing you down, and what each problem costs.</p></li>
-      <li><h3>We choose together</h3><p>We rank what we found by what it’s worth to fix. You decide where to begin. We usually suggest one thing, done properly.</p><p class="get">You get a short plan in plain English, with the price on it.</p></li>
-      <li><h3>We build</h3><p>We make the system and connect it to the tools you already use. Your team tries it early and tells us what’s wrong with it.</p><p class="get">You get something working, used by real people on real work.</p></li>
-      <li><h3>We make it yours</h3><p>We train your team, write everything down, and check the results against what we set out to do.</p><p class="get">You get a system that keeps running, with or without us.</p></li>
-    </ol>
-  </div>
-</section>
-
-<section class="questions wrap" id="questions">
-  <h2>Fair questions</h2>
-  <div>
-    <details open><summary>Do we need to be technical?</summary><p>No. You need to know your business, and you already do. We take care of the technology and explain every decision in words you’d use yourself.</p></details>
-    <details><summary>Is this about replacing our people with AI?</summary><p>It’s about taking the copying, chasing and re-typing off their desks. Judgment, relationships and care stay with your team. We use AI where it earns its place, and something simpler where it doesn’t.</p></details>
-    <details><summary>Will we have to change all our software?</summary><p>Rarely. Most of the time the tools are fine and the gaps between them are the problem. We start with what you have and only suggest a change when it clearly pays for itself.</p></details>
-    <details><summary>Do you work with businesses like ours?</summary><p>We work with businesses in any field. Late follow-ups, scattered information and work that depends on one person look much the same in a clinic, a workshop or an agency. You bring the knowledge of the trade, and we learn the rest by being there.</p></details>
-    <details><summary>Are we too small for this?</summary><p>If a few people are holding everything together, you’re the right size. In a small business, every freed-up hour goes straight back to customers.</p></details>
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <div class="wrap">
-    <div class="contact-text">
-      <h2>Tell us what’s slowing you&nbsp;down</h2>
-      <p>A few lines is plenty. We’ll read it ourselves, then suggest a time to talk. If we’re not the right fit, we’ll say so.</p>
-    </div>
-    <!-- Set data-endpoint to your form service URL to start receiving messages. -->
-    <form id="form" data-endpoint="" novalidate>
-      <div><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
-      <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
-      <div class="wide"><label for="company">Business name</label><input id="company" name="company" autocomplete="organization"></div>
-      <div class="wide"><label for="message">What feels harder than it should?</label><textarea id="message" name="message" rows="3" required></textarea></div>
-      <div class="wide send"><button class="button" type="submit">Send it over</button><p id="status" role="status"></p></div>
-    </form>
+    <h2 id="closing-title">Start with the moment that costs you most.</h2>
+    <p>A Growth Assessment starts with a conversation, so the first thing we build is the one worth building.</p>
+    <p class="actions"><a class="button" href="contact.html" data-track="cta" data-cta="home-closing">Book a Growth Assessment</a></p>
   </div>
 </section>
 
@@ -126,13 +116,14 @@
 
 <footer>
   <div class="wrap">
-    <p>Enterprise strength for every size of business.</p>
-    <nav aria-label="Footer"><a href="#help">Where we help</a><a href="#beliefs">What we believe</a><a href="#work">How we work</a><a href="#questions">Questions</a><a href="#contact">Contact</a></nav>
+    <p>Enterprise capabilities. Accessible expertise. Measurable impact.</p>
+    <nav aria-label="Footer"><a href="services/index.html">Services</a><a href="examples.html">Examples</a><a href="how-we-work.html">How we work</a><a href="how-we-work.html#faq">FAQ</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav>
+    <!-- TODO(contact): add a branded business email address and business contact details here. -->
     <p class="name" aria-hidden="true">Blue Odyssey</p>
     <p class="legal">© <span id="year">2026</span> Blue Odyssey</p>
   </div>
 </footer>
 
-<script src="main.js"></script>
+<script src="main.js" defer></script>
 </body>
 </html>
