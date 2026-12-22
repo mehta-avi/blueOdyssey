@@ -15,6 +15,7 @@
 <link rel="preload" href="../assets/fonts/hedvig-serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/hedvig-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../pages.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -29,7 +30,7 @@
 </script>
 <!-- TODO(analytics): add the same analytics snippet as index.html here. -->
 </head>
-<body class="page">
+<body class="pg-service">
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top" id="top">
@@ -38,84 +39,94 @@
     Blue Odyssey
   </a>
   <nav id="nav" aria-label="Main">
-    <a href="../index.html#solutions">Solutions</a>
-    <a href="../index.html#approach">Our Approach</a>
-    <a href="../index.html#examples">Examples</a>
-    <a href="../index.html#faq">FAQ</a>
+    <a href="index.html" aria-current="page">Services</a>
+    <a href="../examples.html">Examples</a>
+    <a href="../how-we-work.html">How we work</a>
+    <a href="../how-we-work.html#faq">FAQ</a>
+    <a class="nav-cta" href="../contact.html" data-track="cta" data-cta="service-growth-marketing-menu">Book a Growth Assessment</a>
   </nav>
-  <a class="talk" href="../index.html#contact" data-track="cta" data-cta="service-growth-marketing">Book a Growth Assessment</a>
+  <a class="talk" href="../contact.html" data-track="cta" data-cta="service-growth-marketing-header">Book a Growth Assessment</a>
   <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
 </header>
 
 <main id="main">
-  <a class="back" href="../index.html">← Back to home</a>
-
-  <div class="page-head">
-    <p class="eyebrow">Service 01</p>
-    <h1>Business Growth &amp; Marketing</h1>
-    <p>Turn marketing expenditure into measurable business growth.</p>
-  </div>
-
-  <section class="prose">
-    <h2>Make every marketing investment work harder.</h2>
-    <p>Marketing should be more than visibility. It should generate demand, convert opportunities into revenue and build lasting customer relationships.</p>
-    <p>We combine strategy, technology and AI to build measurable growth systems that help businesses acquire, engage and retain customers more effectively.</p>
+  <section class="page-hero" aria-labelledby="ph-title">
+    <picture class="page-hero-art">
+      <source media="(max-width: 640px)" srcset="../assets/page-services-m.webp" width="780" height="1120">
+      <source type="image/webp" srcset="../assets/page-services-1280.webp 1280w, ../assets/page-services-1920.webp 1920w" sizes="100vw" width="1920" height="914">
+      <img src="../assets/hero.jpg" alt="" width="2880" height="1800" fetchpriority="high" decoding="async">
+    </picture>
+    <div class="page-hero-text wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li><a href="index.html">Services</a></li><li aria-current="page">Growth &amp; Marketing</li></ol></nav>
+      <h1 id="ph-title">Business Growth &amp; Marketing</h1>
+      <p class="page-hero-lede">Marketing spend turned into measurable business growth.</p>
+    </div>
   </section>
 
-  <!-- TODO(scope): only list services Blue Odyssey can genuinely deliver today; mark developing capabilities as areas of focus. -->
-  <table class="svc-table">
-    <caption>Common problems and how we address them</caption>
-    <thead><tr><th scope="col">Business problem</th><th scope="col">Blue Odyssey solution</th><th scope="col">Desired outcome</th></tr></thead>
-    <tbody>
-      <tr><td data-label="Business problem">Inconsistent lead generation</td><td data-label="Blue Odyssey solution">Lead-generation strategy and targeted campaigns</td><td data-label="Desired outcome">More consistent sales opportunities</td></tr>
-      <tr><td data-label="Business problem">Low lead conversion</td><td data-label="Blue Odyssey solution">CRM workflows, lead scoring and follow-up automation</td><td data-label="Desired outcome">Higher conversion</td></tr>
-      <tr><td data-label="Business problem">Missed enquiries</td><td data-label="Blue Odyssey solution">Intelligent enquiry management and routing</td><td data-label="Desired outcome">Fewer lost opportunities</td></tr>
-      <tr><td data-label="Business problem">Poor marketing strategy</td><td data-label="Blue Odyssey solution">Customer segmentation and channel strategy</td><td data-label="Desired outcome">More effective marketing</td></tr>
-      <tr><td data-label="Business problem">High customer acquisition costs</td><td data-label="Blue Odyssey solution">Campaign optimization and attribution</td><td data-label="Desired outcome">Improved marketing efficiency</td></tr>
-      <tr><td data-label="Business problem">Inconsistent social media</td><td data-label="Blue Odyssey solution">AI-assisted content workflows and scheduling</td><td data-label="Desired outcome">Consistent brand presence</td></tr>
-      <tr><td data-label="Business problem">Expensive content production</td><td data-label="Blue Odyssey solution">AI-enabled creative workflows</td><td data-label="Desired outcome">Lower production effort</td></tr>
-      <tr><td data-label="Business problem">Poor website conversion</td><td data-label="Blue Odyssey solution">User-journey and conversion optimization</td><td data-label="Desired outcome">More qualified enquiries</td></tr>
-      <tr><td data-label="Business problem">Limited personalization</td><td data-label="Blue Odyssey solution">Customer segmentation and tailored campaigns</td><td data-label="Desired outcome">Greater engagement</td></tr>
-      <tr><td data-label="Business problem">Weak retention</td><td data-label="Blue Odyssey solution">Automated lifecycle marketing</td><td data-label="Desired outcome">More repeat purchases</td></tr>
-      <tr><td data-label="Business problem">Weak differentiation</td><td data-label="Blue Odyssey solution">Brand positioning and competitor analysis</td><td data-label="Desired outcome">Stronger market position</td></tr>
-      <tr><td data-label="Business problem">Limited market research</td><td data-label="Blue Odyssey solution">Market and competitor intelligence</td><td data-label="Desired outcome">Better strategic decisions</td></tr>
-      <tr><td data-label="Business problem">Underused customer database</td><td data-label="Blue Odyssey solution">CRM reactivation campaigns</td><td data-label="Desired outcome">More value from existing relationships</td></tr>
-      <tr><td data-label="Business problem">Poor sales visibility</td><td data-label="Blue Odyssey solution">Pipeline and performance dashboards</td><td data-label="Desired outcome">Better forecasting</td></tr>
-    </tbody>
-  </table>
 
-  <section class="prose">
-    <h2>How we work</h2>
-    <p>Every engagement follows the same four stages: Discover &amp; Diagnose, Prioritize &amp; Strategize, Build &amp; Integrate, and Measure &amp; Optimize. Scope, success measures and price are agreed before work begins, and we start with a clearly defined opportunity rather than a complete transformation. <a class="line" href="../index.html#approach">See our approach</a></p>
+  <section class="fixes-sec wrap" aria-labelledby="fixes-title">
+    <div class="sec-head">
+      <h2 id="fixes-title">Make every marketing investment work harder.</h2>
+    </div>
+    <!-- TODO(scope): only list services Blue Odyssey can genuinely deliver today; mark developing capabilities as areas of focus. -->
+    <div class="fix-key" aria-hidden="true"><div class="fix-key-row"><span>Problem</span><span>What we build</span><span>Desired outcome</span></div></div>
+    <div class="cluster">
+      <h3 id="group-1">Winning and converting leads</h3>
+      <ul class="fixes" aria-labelledby="group-1">
+        <li><p class="fix-problem"><span class="k">Problem: </span>Inconsistent lead generation</p><p class="fix-build"><span class="k">What we build: </span>Lead-generation strategy and targeted campaigns</p><p class="fix-outcome"><span class="k">Desired outcome: </span>More consistent sales opportunities</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Low lead conversion</p><p class="fix-build"><span class="k">What we build: </span>CRM workflows, lead scoring and follow-up automation</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Higher conversion</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Missed enquiries</p><p class="fix-build"><span class="k">What we build: </span>Intelligent enquiry management and routing</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Fewer lost opportunities</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Poor website conversion</p><p class="fix-build"><span class="k">What we build: </span>User-journey and conversion optimization</p><p class="fix-outcome"><span class="k">Desired outcome: </span>More qualified enquiries</p></li>
+      </ul>
+    </div>
+    <div class="cluster">
+      <h3 id="group-2">Strategy and positioning</h3>
+      <ul class="fixes" aria-labelledby="group-2">
+        <li><p class="fix-problem"><span class="k">Problem: </span>Poor marketing strategy</p><p class="fix-build"><span class="k">What we build: </span>Customer segmentation and channel strategy</p><p class="fix-outcome"><span class="k">Desired outcome: </span>More effective marketing</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>High customer acquisition costs</p><p class="fix-build"><span class="k">What we build: </span>Campaign optimization and attribution</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Improved marketing efficiency</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Weak differentiation</p><p class="fix-build"><span class="k">What we build: </span>Brand positioning and competitor analysis</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Stronger market position</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Limited market research</p><p class="fix-build"><span class="k">What we build: </span>Market and competitor intelligence</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Better strategic decisions</p></li>
+      </ul>
+    </div>
+    <div class="cluster">
+      <h3 id="group-3">Content and campaigns</h3>
+      <ul class="fixes" aria-labelledby="group-3">
+        <li><p class="fix-problem"><span class="k">Problem: </span>Inconsistent social media</p><p class="fix-build"><span class="k">What we build: </span>AI-assisted content workflows and scheduling</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Consistent brand presence</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Expensive content production</p><p class="fix-build"><span class="k">What we build: </span>AI-enabled creative workflows</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Lower production effort</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Limited personalization</p><p class="fix-build"><span class="k">What we build: </span>Customer segmentation and tailored campaigns</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Greater engagement</p></li>
+      </ul>
+    </div>
+    <div class="cluster">
+      <h3 id="group-4">Customers and pipeline</h3>
+      <ul class="fixes" aria-labelledby="group-4">
+        <li><p class="fix-problem"><span class="k">Problem: </span>Weak retention</p><p class="fix-build"><span class="k">What we build: </span>Automated lifecycle marketing</p><p class="fix-outcome"><span class="k">Desired outcome: </span>More repeat purchases</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Underused customer database</p><p class="fix-build"><span class="k">What we build: </span>CRM reactivation campaigns</p><p class="fix-outcome"><span class="k">Desired outcome: </span>More value from existing relationships</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Poor sales visibility</p><p class="fix-build"><span class="k">What we build: </span>Pipeline and performance dashboards</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Better forecasting</p></li>
+      </ul>
+    </div>
   </section>
 
-  <section class="page-cta">
-    <h2>Discover what your business could become.</h2>
-    <p>Let’s identify where your business is losing time, revenue and growth potential.</p>
-    <a class="button" href="../index.html#contact" data-track="cta" data-cta="service-growth-marketing-footer">Book a Growth Assessment</a>
+  <p class="method-line wrap">Every engagement follows the same four stages. <a class="line" href="../how-we-work.html">See how we work</a></p>
+
+  <section class="closing" aria-labelledby="closing-title">
+    <div class="wrap">
+      <h2 id="closing-title">Put every enquiry and campaign to work.</h2>
+      <p>We trace how leads arrive, get followed up and convert, then agree what to fix first.</p>
+      <p class="actions"><a class="button" href="../contact.html" data-track="cta" data-cta="service-growth-marketing-closing">Book a Growth Assessment</a><a class="line" href="index.html">All four services</a></p>
+    </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
     <p>Enterprise capabilities. Accessible expertise. Measurable impact.</p>
-    <nav aria-label="Footer"><a href="../index.html#solutions">Solutions</a><a href="../index.html#approach">Our Approach</a><a href="../index.html#examples">Examples</a><a href="../index.html#faq">FAQ</a><a href="../index.html#contact">Contact</a><a href="../privacy.html">Privacy</a></nav>
+    <nav aria-label="Footer"><a href="index.html">Services</a><a href="../examples.html">Examples</a><a href="../how-we-work.html">How we work</a><a href="../how-we-work.html#faq">FAQ</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></nav>
     <!-- TODO(contact): add a branded business email address and business contact details here. -->
     <p class="name" aria-hidden="true">Blue Odyssey</p>
     <p class="legal">© <span id="year">2026</span> Blue Odyssey</p>
   </div>
 </footer>
 
-<script>
-/* Sub-pages do not load main.js (it expects homepage elements). Menu toggle and footer year only. */
-(() => {
-  const header = document.querySelector(".top"), menu = document.querySelector(".menu");
-  const toggle = open => { header.classList.toggle("open", open); menu.setAttribute("aria-expanded", open); menu.textContent = open ? "Close" : "Menu"; };
-  menu.addEventListener("click", () => toggle(!header.classList.contains("open")));
-  document.getElementById("nav").addEventListener("click", () => toggle(false));
-  addEventListener("keydown", e => { if (e.key === "Escape" && header.classList.contains("open")) { toggle(false); menu.focus(); } });
-  document.getElementById("year").textContent = new Date().getFullYear();
-})();
-</script>
+<script src="../main.js" defer></script>
 </body>
 </html>

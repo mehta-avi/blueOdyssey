@@ -17,12 +17,17 @@ Then open http://localhost:4321. Set `PORT` to use a different port (`PORT=4399 
 ```
 server.js                  Local preview server (no dependencies)
 site/
-  index.html               Homepage
-  styles.css               All styles (homepage and sub-pages)
-  main.js                  Homepage behavior: scenarios, assessment, calculator, form, analytics events, hero animation
+  index.html               Homepage: hero, the build-and-hand-over promise, three doors onward (Services, Examples, How we work), closing invitation
+  examples.html            All six scenarios, the order-to-cash walkthrough and the cost calculator
+  how-we-work.html         The four steps and their deliverables, engagement commitments, FAQ
+  contact.html             Growth Assessment form, what happens next, booking link
   privacy.html             Privacy policy (draft, noindex)
+  styles.css               Shared styles: tokens, header, footer, page hero, closing band, all components
+  pages.css                Sub-page layout styles, loaded after styles.css
+  main.js                  Behavior for every page: header, menu, scenarios, example toggle, calculator, form, analytics events, hero animation
   robots.txt
   services/
+    index.html             The four services in overview
     growth-marketing.html
     operations.html
     ai-technology.html
@@ -30,21 +35,20 @@ site/
   assets/                  Images, logo mark and self-hosted fonts
 ```
 
-Sub-pages do not load `main.js` (it expects homepage elements). Each carries a small inline script for the mobile menu and footer year.
+Every page loads the same `main.js` (deferred, at the end of `<body>`); there are no inline scripts. Each feature runs only where its markup is present. Pages that open on artwork (`.hero` or `.page-hero` first in `<main>`) start with a transparent header that turns solid on scroll; the privacy page's header is solid from the start. The scenario picker (examples.html) shows all six scenarios in full.
 
 Open items in the code are marked `TODO(...)`. Search for `TODO(` to find them all.
 
 ## Before launch
 
 **Conversion**
-- [ ] Connect the contact form: set `data-endpoint` on `#form` in `index.html` to the form service URL, then send a test enquiry and confirm it arrives.
+- [ ] Connect the contact form: set `data-endpoint` on `#form` in `contact.html` to the form service URL, then send a test enquiry and confirm it arrives.
 - [ ] Add the booking link: set `data-booking-url` on `#booking` to the scheduling page (for example Cal.com or Calendly).
 - [ ] State whether the Growth Assessment is free, or its scope and price if paid (`TODO(offer)` in the contact section).
 
 **Analytics**
-- [ ] Add the analytics snippet in `<head>` of `index.html`, the service pages and the privacy page. `main.js` sends events to `window.plausible` and/or `window.dataLayer` (GTM/GA4) when either is present:
-  `CTA Click`, `Section View`, `Service Interest`, `Scenario View`, `FAQ Open`, `Assessment Start`, `Assessment Complete`, `Calculator Use`, `Form Start`, `Form Submit`, `Form Error`, `Booking Click`.
-- [ ] Sub-pages do not emit events yet. Their CTAs carry `data-track="cta"` and `data-cta="service-{slug}"` attributes ready for tracking.
+- [ ] Add the analytics snippet in `<head>` of every page. `main.js` sends events to `window.plausible` and/or `window.dataLayer` (GTM/GA4) when either is present, on every page:
+  `CTA Click` (`cta` is the button's `data-cta`, named `<page>-<place>`), `Section View` (any `<section id>` in `<main>`), `Service Interest` (views of `[data-service]` blocks and clicks on links to a service page), `Scenario View` (`scenario`), `FAQ Open`, `Calculator Use`, `Form Start`, `Form Submit`, `Form Error`, `Booking Click`.
 - [ ] Measure qualified leads and booked calls, not only raw form submissions.
 
 **Domain and search**
@@ -54,7 +58,7 @@ Open items in the code are marked `TODO(...)`. Search for `TODO(` to find them a
 
 **Trust and contact**
 - [ ] Set up branded email and add business contact details to the footer on every page.
-- [ ] Add the founders and team section (`#about` in `index.html`, currently `hidden`). Publish only real names, photos and experience.
+- [ ] Add the founders and team section (`#about` in `how-we-work.html`, currently `hidden`). Publish only real names, photos and experience.
 - [ ] Add verified case studies once pilot projects are complete and clients approve (`TODO(proof)`). Label preliminary results as preliminary.
 - [ ] Add the remaining FAQs once policies exist: project length, ownership of what we build, client data handling, privacy and security approach, third-party subscriptions, ongoing support, working with existing providers (`TODO(policy)`).
 - [ ] Confirm every service listed on the service pages can be delivered today; describe developing capabilities as areas of focus (`TODO(scope)`).

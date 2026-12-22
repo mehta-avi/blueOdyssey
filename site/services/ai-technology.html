@@ -15,6 +15,7 @@
 <link rel="preload" href="../assets/fonts/hedvig-serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/hedvig-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../pages.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -29,7 +30,7 @@
 </script>
 <!-- TODO(analytics): add the same analytics snippet as index.html here. -->
 </head>
-<body class="page">
+<body class="pg-service">
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top" id="top">
@@ -38,81 +39,86 @@
     Blue Odyssey
   </a>
   <nav id="nav" aria-label="Main">
-    <a href="../index.html#solutions">Solutions</a>
-    <a href="../index.html#approach">Our Approach</a>
-    <a href="../index.html#examples">Examples</a>
-    <a href="../index.html#faq">FAQ</a>
+    <a href="index.html" aria-current="page">Services</a>
+    <a href="../examples.html">Examples</a>
+    <a href="../how-we-work.html">How we work</a>
+    <a href="../how-we-work.html#faq">FAQ</a>
+    <a class="nav-cta" href="../contact.html" data-track="cta" data-cta="service-ai-technology-menu">Book a Growth Assessment</a>
   </nav>
-  <a class="talk" href="../index.html#contact" data-track="cta" data-cta="service-ai-technology">Book a Growth Assessment</a>
+  <a class="talk" href="../contact.html" data-track="cta" data-cta="service-ai-technology-header">Book a Growth Assessment</a>
   <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
 </header>
 
 <main id="main">
-  <a class="back" href="../index.html">← Back to home</a>
-
-  <div class="page-head">
-    <p class="eyebrow">Service 03</p>
-    <h1>AI &amp; Technology Implementation</h1>
-    <p>Bridge the gap between technological possibility and practical business implementation.</p>
-  </div>
-
-  <section class="prose">
-    <h2>AI is only valuable when it creates business value.</h2>
-    <p>The challenge is no longer access to AI. It is knowing where to apply it, how to integrate it and how to turn its potential into measurable results.</p>
-    <p>We start with the business problem, not the tool. We identify where AI and automation can save time or improve decisions, integrate them with the systems you already use, and keep people in control of the outputs that matter.</p>
+  <section class="page-hero" aria-labelledby="ph-title">
+    <picture class="page-hero-art">
+      <source media="(max-width: 640px)" srcset="../assets/page-services-m.webp" width="780" height="1120">
+      <source type="image/webp" srcset="../assets/page-services-1280.webp 1280w, ../assets/page-services-1920.webp 1920w" sizes="100vw" width="1920" height="914">
+      <img src="../assets/hero.jpg" alt="" width="2880" height="1800" fetchpriority="high" decoding="async">
+    </picture>
+    <div class="page-hero-text wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li><a href="index.html">Services</a></li><li aria-current="page">AI &amp; Technology</li></ol></nav>
+      <h1 id="ph-title">AI &amp; Technology Implementation</h1>
+      <p class="page-hero-lede">AI where it saves time or improves decisions, inside your existing systems.</p>
+    </div>
   </section>
 
-  <!-- TODO(scope): only list services Blue Odyssey can genuinely deliver today; mark developing capabilities as areas of focus. -->
-  <table class="svc-table">
-    <caption>Common problems and how we address them</caption>
-    <thead><tr><th scope="col">Business problem</th><th scope="col">Blue Odyssey solution</th></tr></thead>
-    <tbody>
-      <tr><td data-label="Business problem">Uncertainty about where to use AI</td><td data-label="Blue Odyssey solution">AI opportunity assessment</td></tr>
-      <tr><td data-label="Business problem">Too many AI tools and subscriptions</td><td data-label="Blue Odyssey solution">Technology evaluation and consolidation</td></tr>
-      <tr><td data-label="Business problem">Lack of technical expertise</td><td data-label="Blue Odyssey solution">End-to-end implementation</td></tr>
-      <tr><td data-label="Business problem">Tools not connected to business systems</td><td data-label="Blue Odyssey solution">Custom integration</td></tr>
-      <tr><td data-label="Business problem">Low employee adoption</td><td data-label="Blue Odyssey solution">Training and adoption programs</td></tr>
-      <tr><td data-label="Business problem">Information scattered across departments</td><td data-label="Blue Odyssey solution">Centralized knowledge systems</td></tr>
-      <tr><td data-label="Business problem">Time-consuming document processing</td><td data-label="Blue Odyssey solution">Intelligent document automation</td></tr>
-      <tr><td data-label="Business problem">Generic AI outputs</td><td data-label="Blue Odyssey solution">Business-specific AI assistants</td></tr>
-      <tr><td data-label="Business problem">Inaccurate AI responses</td><td data-label="Blue Odyssey solution">Validation and human oversight</td></tr>
-      <tr><td data-label="Business problem">Sensitive data concerns</td><td data-label="Blue Odyssey solution">Appropriate access and data-governance controls</td></tr>
-      <tr><td data-label="Business problem">Technology investments without measurable results</td><td data-label="Blue Odyssey solution">ROI evaluation and performance measurement</td></tr>
-    </tbody>
-  </table>
 
-  <section class="prose">
-    <h2>How we work</h2>
-    <p>Every engagement follows the same four stages: Discover &amp; Diagnose, Prioritize &amp; Strategize, Build &amp; Integrate, and Measure &amp; Optimize. Scope, success measures and price are agreed before work begins, and we start with a clearly defined opportunity rather than a complete transformation. <a class="line" href="../index.html#approach">See our approach</a></p>
+  <section class="fixes-sec wrap" aria-labelledby="fixes-title">
+    <div class="sec-head">
+      <h2 id="fixes-title">AI only counts when it creates business value.</h2>
+    </div>
+    <!-- TODO(scope): only list services Blue Odyssey can genuinely deliver today; mark developing capabilities as areas of focus. -->
+    <div class="fix-key" aria-hidden="true"><div class="fix-key-row two"><span>Problem</span><span>What we build</span></div></div>
+    <div class="cluster">
+      <h3 id="group-1">Knowing where to start</h3>
+      <ul class="fixes two" aria-labelledby="group-1">
+        <li><p class="fix-problem"><span class="k">Problem: </span>Uncertainty about where to use AI</p><p class="fix-build"><span class="k">What we build: </span>AI opportunity assessment</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Too many AI tools and subscriptions</p><p class="fix-build"><span class="k">What we build: </span>Technology evaluation and consolidation</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Lack of technical expertise</p><p class="fix-build"><span class="k">What we build: </span>End-to-end implementation</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Technology investments without measurable results</p><p class="fix-build"><span class="k">What we build: </span>ROI evaluation and performance measurement</p></li>
+      </ul>
+    </div>
+    <div class="cluster">
+      <h3 id="group-2">Putting AI to work</h3>
+      <ul class="fixes two" aria-labelledby="group-2">
+        <li><p class="fix-problem"><span class="k">Problem: </span>Tools not connected to business systems</p><p class="fix-build"><span class="k">What we build: </span>Custom integration</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Information scattered across departments</p><p class="fix-build"><span class="k">What we build: </span>Centralized knowledge systems</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Time-consuming document processing</p><p class="fix-build"><span class="k">What we build: </span>Intelligent document automation</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Low employee adoption</p><p class="fix-build"><span class="k">What we build: </span>Training and adoption programs</p></li>
+      </ul>
+    </div>
+    <div class="cluster">
+      <h3 id="group-3">Keeping it accurate and safe</h3>
+      <ul class="fixes two" aria-labelledby="group-3">
+        <li><p class="fix-problem"><span class="k">Problem: </span>Generic AI outputs</p><p class="fix-build"><span class="k">What we build: </span>Business-specific AI assistants</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Inaccurate AI responses</p><p class="fix-build"><span class="k">What we build: </span>Validation and human oversight</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Sensitive data concerns</p><p class="fix-build"><span class="k">What we build: </span>Appropriate access and data-governance controls</p></li>
+      </ul>
+    </div>
   </section>
 
-  <section class="page-cta">
-    <h2>Discover what your business could become.</h2>
-    <p>Let’s identify where your business is losing time, revenue and growth potential.</p>
-    <a class="button" href="../index.html#contact" data-track="cta" data-cta="service-ai-technology-footer">Book a Growth Assessment</a>
+  <p class="method-line wrap">Every engagement follows the same four stages. <a class="line" href="../how-we-work.html">See how we work</a></p>
+
+  <section class="closing" aria-labelledby="closing-title">
+    <div class="wrap">
+      <h2 id="closing-title">Find where AI belongs in your business.</h2>
+      <p>We start with the business problem, not the tool, and say plainly where AI would not pay off.</p>
+      <p class="actions"><a class="button" href="../contact.html" data-track="cta" data-cta="service-ai-technology-closing">Book a Growth Assessment</a><a class="line" href="index.html">All four services</a></p>
+    </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
     <p>Enterprise capabilities. Accessible expertise. Measurable impact.</p>
-    <nav aria-label="Footer"><a href="../index.html#solutions">Solutions</a><a href="../index.html#approach">Our Approach</a><a href="../index.html#examples">Examples</a><a href="../index.html#faq">FAQ</a><a href="../index.html#contact">Contact</a><a href="../privacy.html">Privacy</a></nav>
+    <nav aria-label="Footer"><a href="index.html">Services</a><a href="../examples.html">Examples</a><a href="../how-we-work.html">How we work</a><a href="../how-we-work.html#faq">FAQ</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></nav>
     <!-- TODO(contact): add a branded business email address and business contact details here. -->
     <p class="name" aria-hidden="true">Blue Odyssey</p>
     <p class="legal">© <span id="year">2026</span> Blue Odyssey</p>
   </div>
 </footer>
 
-<script>
-/* Sub-pages do not load main.js (it expects homepage elements). Menu toggle and footer year only. */
-(() => {
-  const header = document.querySelector(".top"), menu = document.querySelector(".menu");
-  const toggle = open => { header.classList.toggle("open", open); menu.setAttribute("aria-expanded", open); menu.textContent = open ? "Close" : "Menu"; };
-  menu.addEventListener("click", () => toggle(!header.classList.contains("open")));
-  document.getElementById("nav").addEventListener("click", () => toggle(false));
-  addEventListener("keydown", e => { if (e.key === "Escape" && header.classList.contains("open")) { toggle(false); menu.focus(); } });
-  document.getElementById("year").textContent = new Date().getFullYear();
-})();
-</script>
+<script src="../main.js" defer></script>
 </body>
 </html>

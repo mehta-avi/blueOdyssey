@@ -15,6 +15,7 @@
 <link rel="preload" href="../assets/fonts/hedvig-serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/hedvig-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../pages.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -29,7 +30,7 @@
 </script>
 <!-- TODO(analytics): add the same analytics snippet as index.html here. -->
 </head>
-<body class="page">
+<body class="pg-service">
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top" id="top">
@@ -38,86 +39,96 @@
     Blue Odyssey
   </a>
   <nav id="nav" aria-label="Main">
-    <a href="../index.html#solutions">Solutions</a>
-    <a href="../index.html#approach">Our Approach</a>
-    <a href="../index.html#examples">Examples</a>
-    <a href="../index.html#faq">FAQ</a>
+    <a href="index.html" aria-current="page">Services</a>
+    <a href="../examples.html">Examples</a>
+    <a href="../how-we-work.html">How we work</a>
+    <a href="../how-we-work.html#faq">FAQ</a>
+    <a class="nav-cta" href="../contact.html" data-track="cta" data-cta="service-operations-menu">Book a Growth Assessment</a>
   </nav>
-  <a class="talk" href="../index.html#contact" data-track="cta" data-cta="service-operations">Book a Growth Assessment</a>
+  <a class="talk" href="../contact.html" data-track="cta" data-cta="service-operations-header">Book a Growth Assessment</a>
   <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
 </header>
 
 <main id="main">
-  <a class="back" href="../index.html">← Back to home</a>
-
-  <div class="page-head">
-    <p class="eyebrow">Service 02</p>
-    <h1>Operations &amp; Business Efficiency</h1>
-    <p>Build a business that can grow without proportionately increasing its operating costs.</p>
-  </div>
-
-  <section class="prose">
-    <h2>Growth shouldn’t create more complexity.</h2>
-    <p>As businesses grow, so do their operational challenges. Disconnected systems, repetitive processes and manual dependencies consume valuable resources and gradually erode profitability.</p>
-    <p>We design and implement business systems that simplify operations, reduce inefficiencies and create the infrastructure required for sustainable growth.</p>
+  <section class="page-hero" aria-labelledby="ph-title">
+    <picture class="page-hero-art">
+      <source media="(max-width: 640px)" srcset="../assets/page-services-m.webp" width="780" height="1120">
+      <source type="image/webp" srcset="../assets/page-services-1280.webp 1280w, ../assets/page-services-1920.webp 1920w" sizes="100vw" width="1920" height="914">
+      <img src="../assets/hero.jpg" alt="" width="2880" height="1800" fetchpriority="high" decoding="async">
+    </picture>
+    <div class="page-hero-text wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li><a href="index.html">Services</a></li><li aria-current="page">Operations</li></ol></nav>
+      <h1 id="ph-title">Operations &amp; Business Efficiency</h1>
+      <p class="page-hero-lede">Grow the business without its operating costs growing at the same rate.</p>
+    </div>
   </section>
 
-  <!-- TODO(scope): only list services Blue Odyssey can genuinely deliver today; mark developing capabilities as areas of focus. -->
-  <table class="svc-table">
-    <caption>Common problems and how we address them</caption>
-    <thead><tr><th scope="col">Business problem</th><th scope="col">Blue Odyssey solution</th><th scope="col">Desired outcome</th></tr></thead>
-    <tbody>
-      <tr><td data-label="Business problem">Repetitive administrative work</td><td data-label="Blue Odyssey solution">Workflow automation</td><td data-label="Desired outcome">Less manual work</td></tr>
-      <tr><td data-label="Business problem">Owner dependency</td><td data-label="Blue Odyssey solution">Process standardization and delegation systems</td><td data-label="Desired outcome">Greater independence</td></tr>
-      <tr><td data-label="Business problem">Employee dependency</td><td data-label="Blue Odyssey solution">Digital SOPs and knowledge bases</td><td data-label="Desired outcome">Business continuity</td></tr>
-      <tr><td data-label="Business problem">Disconnected software</td><td data-label="Blue Odyssey solution">System integration</td><td data-label="Desired outcome">Connected operations</td></tr>
-      <tr><td data-label="Business problem">Spreadsheet dependency</td><td data-label="Blue Odyssey solution">Centralized databases and management platforms</td><td data-label="Desired outcome">Better visibility</td></tr>
-      <tr><td data-label="Business problem">Duplicate entries and errors</td><td data-label="Blue Odyssey solution">Automated validation and data processing</td><td data-label="Desired outcome">Improved accuracy</td></tr>
-      <tr><td data-label="Business problem">Slow quotations</td><td data-label="Blue Odyssey solution">Intelligent quotation workflows</td><td data-label="Desired outcome">Faster sales cycles</td></tr>
-      <tr><td data-label="Business problem">Poor project tracking</td><td data-label="Blue Odyssey solution">Project-management workflows</td><td data-label="Desired outcome">Better delivery</td></tr>
-      <tr><td data-label="Business problem">Inventory discrepancies</td><td data-label="Blue Odyssey solution">Integrated inventory tracking and alerts</td><td data-label="Desired outcome">Better inventory control</td></tr>
-      <tr><td data-label="Business problem">Delayed invoicing</td><td data-label="Blue Odyssey solution">Automated invoice preparation and approvals</td><td data-label="Desired outcome">Faster billing</td></tr>
-      <tr><td data-label="Business problem">Outstanding receivables</td><td data-label="Blue Odyssey solution">Payment monitoring and follow-ups</td><td data-label="Desired outcome">Better collections visibility</td></tr>
-      <tr><td data-label="Business problem">High overhead</td><td data-label="Blue Odyssey solution">Process and resource optimization</td><td data-label="Desired outcome">Improved margins</td></tr>
-      <tr><td data-label="Business problem">Inefficient customer service</td><td data-label="Blue Odyssey solution">AI-assisted support and escalation</td><td data-label="Desired outcome">Faster responses</td></tr>
-      <tr><td data-label="Business problem">Poor internal communication</td><td data-label="Blue Odyssey solution">Centralized information and notifications</td><td data-label="Desired outcome">Better collaboration</td></tr>
-      <tr><td data-label="Business problem">Lack of accountability</td><td data-label="Blue Odyssey solution">KPI dashboards and task ownership</td><td data-label="Desired outcome">Improved performance</td></tr>
-      <tr><td data-label="Business problem">Difficulty scaling</td><td data-label="Blue Odyssey solution">Standardized, repeatable systems</td><td data-label="Desired outcome">Greater capacity</td></tr>
-    </tbody>
-  </table>
 
-  <section class="prose">
-    <h2>How we work</h2>
-    <p>Every engagement follows the same four stages: Discover &amp; Diagnose, Prioritize &amp; Strategize, Build &amp; Integrate, and Measure &amp; Optimize. Scope, success measures and price are agreed before work begins, and we start with a clearly defined opportunity rather than a complete transformation. <a class="line" href="../index.html#approach">See our approach</a></p>
+  <section class="fixes-sec wrap" aria-labelledby="fixes-title">
+    <div class="sec-head">
+      <h2 id="fixes-title">Growth shouldn’t create more complexity.</h2>
+    </div>
+    <!-- TODO(scope): only list services Blue Odyssey can genuinely deliver today; mark developing capabilities as areas of focus. -->
+    <div class="fix-key" aria-hidden="true"><div class="fix-key-row"><span>Problem</span><span>What we build</span><span>Desired outcome</span></div></div>
+    <div class="cluster">
+      <h3 id="group-1">Manual work and disconnected systems</h3>
+      <ul class="fixes" aria-labelledby="group-1">
+        <li><p class="fix-problem"><span class="k">Problem: </span>Repetitive administrative work</p><p class="fix-build"><span class="k">What we build: </span>Workflow automation</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Less manual work</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Disconnected software</p><p class="fix-build"><span class="k">What we build: </span>System integration</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Connected operations</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Spreadsheet dependency</p><p class="fix-build"><span class="k">What we build: </span>Centralized databases and management platforms</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Better visibility</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Duplicate entries and errors</p><p class="fix-build"><span class="k">What we build: </span>Automated validation and data processing</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Improved accuracy</p></li>
+      </ul>
+    </div>
+    <div class="cluster">
+      <h3 id="group-2">Quotes, stock and cash</h3>
+      <ul class="fixes" aria-labelledby="group-2">
+        <li><p class="fix-problem"><span class="k">Problem: </span>Slow quotations</p><p class="fix-build"><span class="k">What we build: </span>Intelligent quotation workflows</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Faster sales cycles</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Inventory discrepancies</p><p class="fix-build"><span class="k">What we build: </span>Integrated inventory tracking and alerts</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Better inventory control</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Delayed invoicing</p><p class="fix-build"><span class="k">What we build: </span>Automated invoice preparation and approvals</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Faster billing</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Outstanding receivables</p><p class="fix-build"><span class="k">What we build: </span>Payment monitoring and follow-ups</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Better collections visibility</p></li>
+      </ul>
+    </div>
+    <div class="cluster">
+      <h3 id="group-3">People, knowledge and service</h3>
+      <ul class="fixes" aria-labelledby="group-3">
+        <li><p class="fix-problem"><span class="k">Problem: </span>Owner dependency</p><p class="fix-build"><span class="k">What we build: </span>Process standardization and delegation systems</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Greater independence</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Employee dependency</p><p class="fix-build"><span class="k">What we build: </span>Digital SOPs and knowledge bases</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Business continuity</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Poor internal communication</p><p class="fix-build"><span class="k">What we build: </span>Centralized information and notifications</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Better collaboration</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Inefficient customer service</p><p class="fix-build"><span class="k">What we build: </span>AI-assisted support and escalation</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Faster responses</p></li>
+      </ul>
+    </div>
+    <div class="cluster">
+      <h3 id="group-4">Control and capacity</h3>
+      <ul class="fixes" aria-labelledby="group-4">
+        <li><p class="fix-problem"><span class="k">Problem: </span>Poor project tracking</p><p class="fix-build"><span class="k">What we build: </span>Project-management workflows</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Better delivery</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Lack of accountability</p><p class="fix-build"><span class="k">What we build: </span>KPI dashboards and task ownership</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Improved performance</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>High overhead</p><p class="fix-build"><span class="k">What we build: </span>Process and resource optimization</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Improved margins</p></li>
+        <li><p class="fix-problem"><span class="k">Problem: </span>Difficulty scaling</p><p class="fix-build"><span class="k">What we build: </span>Standardized, repeatable systems</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Greater capacity</p></li>
+      </ul>
+    </div>
   </section>
 
-  <section class="page-cta">
-    <h2>Discover what your business could become.</h2>
-    <p>Let’s identify where your business is losing time, revenue and growth potential.</p>
-    <a class="button" href="../index.html#contact" data-track="cta" data-cta="service-operations-footer">Book a Growth Assessment</a>
+  <p class="method-line wrap">Every engagement follows the same four stages. <a class="line" href="../how-we-work.html">See how we work</a></p>
+
+  <section class="closing" aria-labelledby="closing-title">
+    <div class="wrap">
+      <h2 id="closing-title">Let the business grow past its manual work.</h2>
+      <p>We map the repetitive tasks and one-person knowledge, then agree what to automate first.</p>
+      <p class="actions"><a class="button" href="../contact.html" data-track="cta" data-cta="service-operations-closing">Book a Growth Assessment</a><a class="line" href="index.html">All four services</a></p>
+    </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
     <p>Enterprise capabilities. Accessible expertise. Measurable impact.</p>
-    <nav aria-label="Footer"><a href="../index.html#solutions">Solutions</a><a href="../index.html#approach">Our Approach</a><a href="../index.html#examples">Examples</a><a href="../index.html#faq">FAQ</a><a href="../index.html#contact">Contact</a><a href="../privacy.html">Privacy</a></nav>
+    <nav aria-label="Footer"><a href="index.html">Services</a><a href="../examples.html">Examples</a><a href="../how-we-work.html">How we work</a><a href="../how-we-work.html#faq">FAQ</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy</a></nav>
     <!-- TODO(contact): add a branded business email address and business contact details here. -->
     <p class="name" aria-hidden="true">Blue Odyssey</p>
     <p class="legal">© <span id="year">2026</span> Blue Odyssey</p>
   </div>
 </footer>
 
-<script>
-/* Sub-pages do not load main.js (it expects homepage elements). Menu toggle and footer year only. */
-(() => {
-  const header = document.querySelector(".top"), menu = document.querySelector(".menu");
-  const toggle = open => { header.classList.toggle("open", open); menu.setAttribute("aria-expanded", open); menu.textContent = open ? "Close" : "Menu"; };
-  menu.addEventListener("click", () => toggle(!header.classList.contains("open")));
-  document.getElementById("nav").addEventListener("click", () => toggle(false));
-  addEventListener("keydown", e => { if (e.key === "Escape" && header.classList.contains("open")) { toggle(false); menu.focus(); } });
-  document.getElementById("year").textContent = new Date().getFullYear();
-})();
-</script>
+<script src="../main.js" defer></script>
 </body>
 </html>

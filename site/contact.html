@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a Growth Assessment | Blue Odyssey</title>
+<meta name="description" content="Tell Blue Odyssey about your business and its main challenge. We read every enquiry ourselves, reply by email and arrange an initial conversation.">
+<meta name="theme-color" content="#536b7b">
+<!-- TODO(domain): once the custom domain is live, add <link rel="canonical"> and absolute og:url / og:image. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Blue Odyssey">
+<meta property="og:title" content="Book a Growth Assessment | Blue Odyssey">
+<meta property="og:description" content="Let’s find where your business is losing time, revenue and growth potential, and the practical ways to unlock it.">
+<meta property="og:image" content="assets/morning.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/hedvig-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/hedvig-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="pages.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "name": "Book a Growth Assessment",
+  "description": "Tell Blue Odyssey about your business and its main challenge. We read every enquiry ourselves, reply by email and arrange an initial conversation.",
+  "publisher": { "@type": "ProfessionalService", "name": "Blue Odyssey" }
+}
+</script>
+<!-- TODO(analytics): add the same analytics snippet as index.html here. -->
+</head>
+<body class="pg-contact">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top" id="top">
+  <a class="brand" href="index.html">
+    <svg viewBox="0 0 24 28" aria-hidden="true"><path d="M11 2C10 11 7 17 2 21c3-1 6-1 9 0zM13 0c5 8 8 14 9 21-3-1-6-1-9 0zM1 24c7 2 15 2 22 0-1 2-3 3.5-5 4H7c-3-.5-5-2-6-4z"/></svg>
+    Blue Odyssey
+  </a>
+  <nav id="nav" aria-label="Main">
+    <a href="services/index.html">Services</a>
+    <a href="examples.html">Examples</a>
+    <a href="how-we-work.html">How we work</a>
+    <a href="how-we-work.html#faq">FAQ</a>
+    <a class="nav-cta" href="#enquiry" data-track="cta" data-cta="contact-menu">Book a Growth Assessment</a>
+  </nav>
+  <a class="talk" href="#enquiry" data-track="cta" data-cta="contact-header">Book a Growth Assessment</a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+</header>
+
+<main id="main">
+
+<section class="page-hero" aria-labelledby="ph-title">
+  <picture class="page-hero-art">
+    <source media="(max-width: 640px)" srcset="assets/page-contact-m.webp" width="780" height="1120">
+    <source type="image/webp" srcset="assets/page-contact-1280.webp 1280w, assets/page-contact-1920.webp 1920w" sizes="100vw" width="1920" height="914">
+    <img src="assets/morning.jpg" alt="" width="2600" height="1400" fetchpriority="high" decoding="async">
+  </picture>
+  <div class="page-hero-text wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Contact</li></ol></nav>
+    <h1 id="ph-title">Book a Growth Assessment.</h1>
+    <p class="page-hero-lede">We find where your business loses time and revenue, and the practical ways to recover it.</p>
+    <!-- TODO(offer): state clearly whether the Growth Assessment is free, or its scope and price if paid. -->
+  </div>
+</section>
+
+<section class="enquire" id="contact" aria-labelledby="form-title">
+  <div class="wrap">
+    <div class="enquire-form" id="enquiry">
+      <h2 id="form-title">Tell us about your business.</h2>
+      <!-- Set data-endpoint to your form service URL to start receiving enquiries. -->
+      <form id="form" data-endpoint="" novalidate>
+        <div><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required><p class="error" id="name-error" hidden></p></div>
+        <div><label for="email">Business email</label><input id="email" name="email" type="email" autocomplete="email" required><p class="error" id="email-error" hidden></p></div>
+        <div><label for="company">Company name</label><input id="company" name="company" autocomplete="organization" required><p class="error" id="company-error" hidden></p></div>
+        <div><label for="website">Company website <span class="opt">(optional)</span></label><input id="website" name="website" type="url" inputmode="url" autocomplete="url" placeholder="https://"><p class="error" id="website-error" hidden></p></div>
+        <div class="wide"><label for="challenge">Primary business challenge</label>
+          <select id="challenge" name="challenge" required>
+            <option value="">Choose one</option>
+            <option>Inconsistent sales and lead generation</option>
+            <option>Marketing spend without clear returns</option>
+            <option>Too much manual and repetitive work</option>
+            <option>Difficulty implementing AI</option>
+            <option>Limited business performance visibility</option>
+            <option>Dependence on key employees</option>
+            <option>Increasing operating costs</option>
+            <option>Difficulty scaling the business</option>
+            <option>Something else</option>
+          </select>
+          <p class="error" id="challenge-error" hidden></p>
+        </div>
+        <div class="wide"><label for="message">Anything else <span class="opt">(optional)</span></label><textarea id="message" name="message" rows="3"></textarea></div>
+        <div class="wide send"><button class="button" type="submit" data-cta="contact-form">Book a Growth Assessment</button><p id="status" role="status"></p></div>
+        <p class="wide fine">Please leave out financial or sensitive operational details for now. We use what you send only to reply. <a class="line" href="privacy.html">Privacy policy</a>.</p>
+      </form>
+    </div>
+    <div class="contact-text">
+      <h2>What happens next</h2>
+      <ol class="next">
+        <li>We read it ourselves and reply by email.</li>
+        <li>A first conversation: goals, constraints, priorities.</li>
+        <li>If it fits, a scoped proposal. If not, we’ll say so.</li>
+      </ol>
+      <!-- Set data-booking-url to a scheduling page (e.g. Cal.com or Calendly) to show a booking link. -->
+      <p class="booking" id="booking" data-booking-url="" hidden><a class="line" href="#" data-track="booking">Prefer to pick a time now? Book directly</a></p>
+      <!-- TODO(contact): add a branded business email address and business contact details here. -->
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Enterprise capabilities. Accessible expertise. Measurable impact.</p>
+    <nav aria-label="Footer"><a href="services/index.html">Services</a><a href="examples.html">Examples</a><a href="how-we-work.html">How we work</a><a href="how-we-work.html#faq">FAQ</a><a href="contact.html" aria-current="page">Contact</a><a href="privacy.html">Privacy</a></nav>
+    <!-- TODO(contact): add a branded business email address and business contact details here. -->
+    <p class="name" aria-hidden="true">Blue Odyssey</p>
+    <p class="legal">© <span id="year">2026</span> Blue Odyssey</p>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
