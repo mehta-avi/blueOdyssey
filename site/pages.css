@@ -1,5 +1,5 @@
 /* Inner pages only: services/, examples, how-we-work, contact, privacy. Loaded after styles.css.
-   Shared components (header, .page-hero, .crumbs, .closing, picker, calculator, FAQ, form) live in styles.css. */
+   Shared components (header, .page-hero, .crumbs, .closing, picker, FAQ, form) live in styles.css. */
 
 /* privacy: solid header from the start, so the page clears it */
 body.page{padding-top:var(--top-h,76px)}
@@ -12,25 +12,76 @@ body.page{padding-top:var(--top-h,76px)}
 .sec-head h2{max-width:13em;font-size:clamp(34px,4vw,62px)}
 .sec-head p{max-width:32em;font-size:18px;color:var(--graphite)}
 
-/* ---- Services overview: four rows, one scroll; each row is its detail page's link */
-.svc-list{padding-block:clamp(56px,7vw,112px) var(--space)}
-.svc{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px clamp(20px,2.4vw,40px);align-items:baseline;padding:clamp(26px,2.8vw,40px) 0 clamp(30px,3.2vw,46px);border-top:1px solid var(--hair)}
-.svc:last-child{border-bottom:1px solid var(--hair)}
-/* the one motion moment: an ink rule draws across the row, the arrow lengthens */
-.svc::before{content:"";position:absolute;left:0;right:0;top:-1px;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .9s var(--ease)}
-.svc:hover::before,.svc:focus-within::before{transform:scaleX(1)}
-.svc h2{grid-column:1/span 5;max-width:12em;font-size:clamp(28px,2.7vw,42px);line-height:1.04;letter-spacing:-.028em}
-.svc h2 a{text-decoration:none;color:inherit}
-.svc h2 a::after{content:"";position:absolute;inset:0;z-index:1}
-.svc h2 a:focus-visible{outline:0}
-.svc:has(h2 a:focus-visible){outline:2px solid var(--ink);outline-offset:6px}
-.svc-pitch{grid-column:6/span 3;font:clamp(19px,1.45vw,22px)/1.3 var(--serif);letter-spacing:-.01em;color:var(--ink)}
-.svc ul{grid-column:9/-1;display:grid;gap:6px;padding-right:44px}
-.svc li{position:relative;padding-left:18px;font-size:16px;line-height:1.4;color:var(--graphite)}
-.svc li::before{content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;background:var(--slate)}
-.svc::after{content:"";position:absolute;right:8px;top:clamp(36px,3.6vw,52px);width:22px;height:10px;background:var(--ink);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 10'%3E%3Cpath d='M0 5h20M16 1l4 4-4 4' fill='none' stroke='black' stroke-width='1.3'/%3E%3C/svg%3E") right center/22px 10px no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 10'%3E%3Cpath d='M0 5h20M16 1l4 4-4 4' fill='none' stroke='black' stroke-width='1.3'/%3E%3C/svg%3E") right center/22px 10px no-repeat;transition:transform .9s var(--ease)}
-.svc:hover::after,.svc:focus-within::after{transform:translateX(8px)}
-@media(prefers-reduced-motion:reduce){.svc::before,.svc::after{transition:none}}
+/* ---- Services overview: the Quartet ----------------------------------
+   One seascape (first light to evening) hung as four panels with fine porcelain
+   gutters. Each panel is its service's link. At rest only the names show; on
+   hover or focus the chosen panel's line unfolds and the other three recede
+   behind a porcelain veil. Panels never change width, so the sea stays whole. */
+.pg-services{--q-gap:clamp(6px,.6vw,10px);--q-ease:cubic-bezier(.22,1,.36,1);--q-dur:.75s}
+.pg-services .q-stage{display:flex;flex-direction:column;min-height:100svh;padding-top:var(--top-h,64px)}
+.pg-services .q-head{width:100%;padding-top:clamp(8px,1vw,16px);padding-bottom:clamp(22px,2.4vw,36px)}
+.pg-services .q-head-row{display:flex;flex-wrap:wrap;align-items:last baseline;justify-content:space-between;gap:12px clamp(32px,5vw,96px)}
+.pg-services .q-head h1{margin-top:2px;font-size:clamp(40px,4.4vw,68px);letter-spacing:-.034em}
+
+.quartet{flex:1;display:flex;min-height:520px;max-height:86svh}
+.pg-services .closing{margin-top:var(--space-s)}
+.quartet ol{flex:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--q-gap)}
+.quartet li{position:relative;display:flex}
+.q-panel{position:relative;isolation:isolate;flex:1;display:flex;align-items:flex-end;overflow:hidden;background:var(--slate);color:var(--porcelain)}
+.q-panel picture{display:contents}
+.q-panel img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 50%;transition:filter var(--q-dur) var(--q-ease)}
+/* the veil: porcelain mist that settles over the panels not chosen */
+.q-panel::before{content:"";position:absolute;inset:0;z-index:-1;background:rgb(243 243 240/.42);opacity:0;transition:opacity var(--q-dur) var(--q-ease)}
+/* a low tide of shade under the names, so they hold AA on the water */
+.q-panel::after{content:"";position:absolute;inset:auto 0 0;height:46%;z-index:-1;background:linear-gradient(rgb(31 47 59/0),rgb(31 47 59/.26) 36%,rgb(31 47 59/.54) 66%,rgb(31 47 59/.62));pointer-events:none}
+.q-text{display:flex;flex-direction:column;gap:0;width:100%;padding:clamp(20px,2.2vw,36px) clamp(18px,1.9vw,32px) clamp(24px,2.6vw,40px)}
+.q-name{font:clamp(24px,1.75vw,29px)/1.1 var(--serif);letter-spacing:-.02em;color:inherit;transition:transform var(--q-dur) var(--q-ease)}
+.q-more{display:grid;grid-template-rows:0fr;transition:grid-template-rows var(--q-dur) var(--q-ease)}
+.q-more>span{display:flex;flex-direction:column;align-items:flex-start;gap:16px;overflow:hidden}
+.q-line{display:block;max-width:17em;padding-top:12px;font-size:clamp(15px,1.05vw,17px);line-height:1.45;color:rgb(243 243 240/.92);opacity:0;transform:translateY(8px);transition:opacity var(--q-dur) var(--q-ease),transform var(--q-dur) var(--q-ease)}
+.q-arrow{position:relative;display:block;width:0;height:11px;opacity:0;transition:width 1s var(--q-ease) .08s,opacity .4s var(--q-ease)}
+.q-arrow::before{content:"";position:absolute;left:0;right:1px;top:5px;border-top:1px solid currentColor}
+.q-arrow::after{content:"";position:absolute;right:1px;top:1px;width:8px;height:8px;border-top:1px solid currentColor;border-right:1px solid currentColor;transform:rotate(45deg)}
+/* lit */
+.q-panel:hover .q-more,.q-panel:focus-visible .q-more{grid-template-rows:1fr}
+.q-panel:hover .q-line,.q-panel:focus-visible .q-line{opacity:1;transform:none}
+.q-panel:hover .q-arrow,.q-panel:focus-visible .q-arrow{width:36px;opacity:1}
+/* receding */
+.quartet ol:has(.q-panel:hover) .q-panel:not(:hover)::before,
+.quartet ol:has(.q-panel:focus-visible) .q-panel:not(:focus-visible)::before{opacity:1}
+.quartet ol:has(.q-panel:hover) .q-panel:not(:hover) img,
+.quartet ol:has(.q-panel:focus-visible) .q-panel:not(:focus-visible) img{filter:saturate(.7)}
+.q-panel:focus-visible{outline:1px solid var(--porcelain);outline-offset:-10px}
+/* no hover (touch): every line shows from the start */
+@media(hover:none){
+  .q-more{grid-template-rows:1fr}
+  .q-line{opacity:1;transform:none}
+  .q-arrow{width:28px;opacity:1}
+}
+@media(prefers-reduced-motion:reduce){
+  .q-panel img,.q-panel::before,.q-name,.q-more,.q-line,.q-arrow{transition:none}
+}
+@media(max-width:1000px){
+  .quartet{min-height:max(480px,68svh)}
+  .q-name{font-size:24px}
+}
+/* phones: the four focal moments stacked, still one series; name and line on the page beneath each */
+@media(max-width:640px){
+  .pg-services .q-stage{min-height:0}
+  .pg-services .q-head-row{display:block}
+  .quartet{min-height:0;max-height:none}
+  .quartet ol{grid-template-columns:minmax(0,1fr);gap:clamp(28px,8vw,40px)}
+  .q-panel{flex-direction:column;align-items:stretch;color:var(--ink);background:none}
+  .q-panel picture{display:block;aspect-ratio:12/7;overflow:hidden;background:var(--linen)}
+  .q-panel img{position:static;transition:none}
+  .q-panel::before,.q-panel::after{display:none}
+  .q-text{padding:16px var(--gutter) 0}
+  .q-name{font-size:26px}
+  .q-more{grid-template-rows:1fr}
+  .q-line{opacity:1;transform:none;padding-top:6px;font-size:16px;color:var(--graphite)}
+  .q-arrow{display:none}
+  .q-panel:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+}
 
 /* ---- Service detail pages ------------------------------------------- */
 .fixes-sec{padding-top:var(--space);padding-bottom:var(--space-s)}
@@ -53,7 +104,6 @@ body.page{padding-top:var(--top-h,76px)}
 
 /* ---- Examples --------------------------------------------------------- */
 .scenarios{padding-block:var(--space);background:var(--linen)}
-.assess .calc-intro h2{font-size:clamp(34px,4vw,62px)}
 
 /* ---- How we work ------------------------------------------------------ */
 /* passage.jpg is only 1.6:1, so this hero runs taller and keeps the sky in view */
@@ -126,21 +176,12 @@ body.page{padding-top:var(--top-h,76px)}
   .course>li:last-child{padding-bottom:0}
   .course>li::before{top:1px}
   .course-n{display:block}
-  .svc h2{grid-column:1/span 7}
-  .svc-pitch{grid-column:8/-1;padding-right:44px}
-  .svc ul{grid-column:1/-1;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 24px;padding-right:0}
   .commit-list{grid-template-columns:repeat(2,minmax(0,1fr))}
   .cluster{grid-template-columns:minmax(0,1fr);gap:8px}
   .cluster h3{position:static}
   .fix-key-row{grid-column:1}
 }
 @media(max-width:760px){
-  .svc{gap:10px 0}
-  .svc h2,.svc-pitch,.svc ul{grid-column:1/-1}
-  .svc h2{padding-right:44px}
-  .svc-pitch{padding-right:0}
-  .svc ul{grid-template-columns:minmax(0,1fr)}
-  .svc::after{top:clamp(30px,3.6vw,52px)}
   .commit-list{grid-template-columns:minmax(0,1fr)}
   .commit-list li{padding-bottom:22px}
   .fix-key{display:none}
