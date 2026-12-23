@@ -47,7 +47,7 @@ def scene(name, W, Ht, horizon, sky, haze, near, sea, layers, seed, sun, glow, b
         t = k/(n-1); x = np.arange(W)/Ht
         p = fbm1(x*freq+k*37.3, rng, 9, .47)
         p = np.sqrt(p*p+.0011)*-1.3+.42 + .35*fbm1(x*freq*.5+k*11, rng, 3)
-        if isinstance(tilt, tuple):                       # an island: (centre, half-width)
+        if isinstance(tilt, tuple):                       # an island: (center, half-width)
             env = np.exp(-np.abs((x/asp-tilt[0])/tilt[1])**2.6); p = p*.75+.2
         else: env = 1+tilt*(x/asp-.5)*2
         top = 1-base-height*amp*np.clip(p, 0, None)*np.clip(env, 0, None)

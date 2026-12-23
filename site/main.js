@@ -97,11 +97,11 @@ if (header && menu) {
    fails?] (a time only where the moment has one); todayOut: the cost;
    ours: [time, phrase]; oursOut: what changes; build; measure.          */
 const areas = [
-  { name: "Customer acquisition", line: "A new enquiry arrives on a Tuesday evening.",
+  { name: "Customer acquisition", line: "A new inquiry arrives on a Tuesday evening.",
     today: [["7:40 pm", "It lands in a shared inbox"], ["", "Each assumes the other replied"], ["By Friday", "They chose another supplier", 1]],
     todayOut: "Qualified opportunities go cold.",
     ours: [["7:41 pm", "Acknowledged, assigned to an owner"], ["7:45 pm", "They book a call from your calendar"], ["Wednesday", "Your team joins already briefed"]],
-    oursOut: "Every enquiry answered, owned and followed up.",
+    oursOut: "Every inquiry answered, owned and followed up.",
     build: "CRM setup, lead assignment, reminders and follow-up automation.",
     measure: "Response time, follow-up completion and conversion rate." },
   { name: "Marketing performance", line: "Month end: did the marketing work?",
@@ -256,7 +256,7 @@ if (form) {
       const r = await fetch(url, { method: "POST", headers: { Accept: "application/json" }, body: new FormData(form) });
       if (!r.ok) throw new Error(r.status);
       form.reset();
-      note.textContent = "Thank you. We’ve received your enquiry and will reply by email to arrange a conversation."
+      note.textContent = "Thank you. We’ve received your inquiry and will reply by email to arrange a conversation."
         + (bookingUrl ? " If you’d prefer, you can also pick a time now using the booking link." : "");
       track("Form Submit", { challenge: topic });
     } catch (err) {
@@ -275,9 +275,6 @@ if (contact) {
     near.observe(contact);
   } else contact.classList.add("near");
 }
-
-const year = $("#year");
-if (year) year.textContent = new Date().getFullYear();
 
 /* ---- The sea ------------------------------------------------------- */
 /* Gently moves the water in the hero picture. If WebGL is missing or the
