@@ -18,13 +18,13 @@ Then open http://localhost:4321. Set `PORT` to use a different port (`PORT=4399 
 server.js                  Local preview server (no dependencies)
 site/
   index.html               Homepage: hero, the build-and-hand-over promise, three doors onward (Services, Examples, How we work), closing invitation
-  examples.html            All six scenarios, the order-to-cash walkthrough and the cost calculator
+  examples.html            All six scenarios and the order-to-cash walkthrough
   how-we-work.html         The four steps and their deliverables, engagement commitments, FAQ
   contact.html             Growth Assessment form, what happens next, booking link
   privacy.html             Privacy policy (draft, noindex)
   styles.css               Shared styles: tokens, header, footer, page hero, closing band, all components
   pages.css                Sub-page layout styles, loaded after styles.css
-  main.js                  Behavior for every page: header, menu, scenarios, example toggle, calculator, form, analytics events, hero animation
+  main.js                  Behavior for every page: header, menu, scenarios, example toggle, form, analytics events, hero animation
   robots.txt
   services/
     index.html             The four services in overview
@@ -48,7 +48,7 @@ Open items in the code are marked `TODO(...)`. Search for `TODO(` to find them a
 
 **Analytics**
 - [ ] Add the analytics snippet in `<head>` of every page. `main.js` sends events to `window.plausible` and/or `window.dataLayer` (GTM/GA4) when either is present, on every page:
-  `CTA Click` (`cta` is the button's `data-cta`, named `<page>-<place>`), `Section View` (any `<section id>` in `<main>`), `Service Interest` (views of `[data-service]` blocks and clicks on links to a service page), `Scenario View` (`scenario`), `FAQ Open`, `Calculator Use`, `Form Start`, `Form Submit`, `Form Error`, `Booking Click`.
+  `CTA Click` (`cta` is the button's `data-cta`, named `<page>-<place>`), `Section View` (any `<section id>` in `<main>`), `Service Interest` (views of `[data-service]` blocks and clicks on links to a service page), `Scenario View` (`scenario`), `FAQ Open`, `Form Start`, `Form Submit`, `Form Error`, `Booking Click`.
 - [ ] Measure qualified leads and booked calls, not only raw form submissions.
 
 **Domain and search**

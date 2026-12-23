@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Examples: AI in everyday business situations | Blue Odyssey</title>
-<meta name="description" content="Six everyday business situations, before and with AI; a connected order-to-cash workflow; and a quick estimate of what repetitive work costs you. Illustrations, not client stories.">
+<meta name="description" content="Six everyday business situations, before and with AI, and one connected order-to-cash workflow. Illustrations, not client stories.">
 <meta name="theme-color" content="#536b7b">
 <!-- TODO(domain): once the custom domain is live, add <link rel="canonical"> and absolute og:url / og:image. -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Blue Odyssey">
 <meta property="og:title" content="Examples: AI in everyday business situations | Blue Odyssey">
-<meta property="og:description" content="Six everyday situations before and with AI, a connected workflow and a repetitive-work cost estimate. Illustrations, not client stories.">
+<meta property="og:description" content="Six everyday situations before and with AI, and one connected workflow. Illustrations, not client stories.">
 <meta property="og:image" content="assets/morning.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
@@ -23,7 +23,7 @@
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Examples: AI in everyday business situations",
-  "description": "Six everyday business situations, before and with AI; a connected order-to-cash workflow; and a repetitive-work cost estimate. Illustrations, not client stories.",
+  "description": "Six everyday business situations, before and with AI, and one connected order-to-cash workflow. Illustrations, not client stories.",
   "publisher": { "@type": "ProfessionalService", "name": "Blue Odyssey" }
 }
 </script>
@@ -59,7 +59,7 @@
   <div class="page-hero-text wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Examples</li></ol></nav>
     <h1 id="ph-title">AI at work, in moments you recognize.</h1>
-    <p class="page-hero-lede">Six everyday situations, one connected workflow and an estimate of your own.</p>
+    <p class="page-hero-lede">Six everyday moments and one connected workflow, before and with AI.</p>
   </div>
 </section>
 
@@ -90,49 +90,33 @@
       <label><input type="radio" name="flow-state" value="ai"><span>With AI</span></label>
     </fieldset>
     <p class="visually-hidden" id="flow-status" aria-live="polite"></p>
-    <ol class="flow track">
-      <li><h3>Incoming orders</h3><p class="was">Emailed or phoned in, then re-typed into a spreadsheet.</p><p class="now-is">Captured once, checked automatically, logged in one system.</p></li>
-      <li><h3>Quotation</h3><p class="was">Built by hand from old files, over days.</p><p class="now-is">Drafted from current costs, for a person to approve.</p></li>
-      <li><h3>Production tracking</h3><p class="was">On a whiteboard and in one supervisor’s head.</p><p class="now-is">Every job’s stage visible to all, delays flagged early.</p></li>
-      <li><h3>Inventory</h3><p class="was">Counted when something runs out.</p><p class="now-is">Updated as jobs consume materials, with reorder alerts.</p></li>
-      <li><h3>Customer updates</h3><p class="was">Customers call to ask where their order is.</p><p class="now-is">An update at each milestone, written in your tone.</p></li>
-      <li><h3>Invoicing and receivables</h3><p class="was">Sent late; overdue payments chased when someone remembers.</p><p class="now-is">Drafted when a job ships; overdue accounts chased on schedule.</p></li>
+    <ol class="flow">
+      <li><h3>Incoming orders</h3><p class="was">Phoned or emailed, re-typed into spreadsheets.</p><p class="now-is">Captured once, checked, logged in one system.</p></li>
+      <li><h3>Quotation</h3><p class="was">Hand-built from old files, over days.</p><p class="now-is">Drafted from current costs; a person approves.</p></li>
+      <li><h3>Production tracking</h3><p class="was">A whiteboard and one supervisor’s memory.</p><p class="now-is">Every job’s stage visible; delays flagged early.</p></li>
+      <li><h3>Inventory</h3><p class="was">Counted only when something runs out.</p><p class="now-is">Updated as jobs use materials; reorder alerts.</p></li>
+      <li><h3>Customer updates</h3><p class="was">Customers call to ask where orders are.</p><p class="now-is">Milestone updates, written in your tone.</p></li>
+      <li><h3>Invoicing and receivables</h3><p class="was">Sent late; overdue chased when remembered.</p><p class="now-is">Drafted on shipping; overdue chased on schedule.</p></li>
     </ol>
-    <p class="measure"><strong>How we would measure it:</strong> quote turnaround, on-time delivery, days sales outstanding, weekly hours of manual data entry.</p>
+    <div class="measure">
+      <p>How we would measure it</p>
+      <ul>
+        <li>Quote turnaround</li>
+        <li>On-time delivery</li>
+        <li>Days sales outstanding</li>
+        <li>Weekly hours of manual data entry</li>
+      </ul>
+    </div>
     <!-- TODO(proof): add verified case studies here once pilot projects are complete and clients approve.
          Template: client and context, challenge, intervention, implementation, outcome (baseline, timeframe,
          measurement method), approved testimonial. Label preliminary results as preliminary. -->
   </div>
 </section>
 
-<!-- Cost-of-repetitive-work calculator -->
-<section class="assess" id="calculator" aria-labelledby="calc-title">
-  <div class="wrap">
-    <form class="calc" id="calc">
-      <div class="calc-intro">
-        <h2 id="calc-title">What is repetitive work costing you?</h2>
-        <p>A quick estimate to think with. Nothing you enter is sent anywhere.</p>
-      </div>
-      <div class="fields">
-        <label>People affected<input type="number" name="people" min="1" max="10000" step="1" value="5" inputmode="numeric"></label>
-        <label>Repetitive hours per person, per week<input type="number" name="hours" min="0" max="60" step="0.5" value="6" inputmode="decimal"></label>
-        <label><span>Average cost per employee hour <span class="cur" id="calc-cur"></span></span><input type="number" name="rate" min="0" max="1000" step="1" value="35" inputmode="decimal"></label>
-        <label>Share that could be recovered (%)<input type="number" name="share" min="0" max="100" step="5" value="30" inputmode="numeric"></label>
-      </div>
-      <dl class="figures" aria-live="polite">
-        <div><dt>Repetitive hours a year</dt><dd id="calc-hours">0</dd></div>
-        <div><dt>Labor value of that time</dt><dd id="calc-value">0</dd></div>
-        <div class="key"><dt>Illustrative value recovered</dt><dd id="calc-recovered">0</dd></div>
-      </dl>
-      <p class="fine">Illustrative estimate only. Recovered time is not necessarily a cash saving; actual benefits depend on implementation, adoption, process changes and associated costs.</p>
-    </form>
-  </div>
-</section>
-
 <section class="closing" aria-labelledby="closing-title">
   <div class="wrap">
     <h2 id="closing-title">Recognized your business here?</h2>
-    <p>Tell us which one. We’ll find what it really costs you, and whether to fix it first.</p>
+    <p>Tell us which one, and we’ll find what it really costs you.</p>
     <p class="actions"><a class="button" href="contact.html" data-track="cta" data-cta="examples-closing">Book a Growth Assessment</a><a class="line" href="how-we-work.html">How an engagement runs</a></p>
   </div>
 </section>

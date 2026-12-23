@@ -29,7 +29,7 @@ Decided (2026-12-22): the site leads with the AI consultancy identity. AI is the
 - Engagement method (four steps, each with a deliverable): Discover & Diagnose → Prioritize & Strategize → Build & Integrate → Measure & Optimize.
 - Engagement commitments stated on the site: scope and success measures agreed before work starts; price shown before work begins; software and third-party costs explained up front; testing and acceptance criteria; documentation, training and handover; support defined separately and only if wanted.
 - Entry point: a Growth Assessment conversation. Whether it is free or paid, and its scope, is undecided (`TODO(offer)`).
-- Homepage tools: a self-assessment checklist and a repetitive-work cost calculator. Both run only in the browser; nothing entered is sent anywhere.
+- No on-page tools. The self-assessment checklist and the repetitive-work cost calculator were removed (owner, 2026-12-23: the calculator read as gimmicky). The Examples page shows scenarios and one demonstration workflow instead.
 
 ## Capabilities and Constraints
 
@@ -46,7 +46,7 @@ Decided (2026-12-22): the site leads with the AI consultancy identity. AI is the
 - Voice in the existing copy: plain, confident and commercially grounded. It speaks to outcomes (revenue, margins, efficiency), uses British spelling in places ("enquiry"), and states limits honestly ("If not, we'll say so").
 - Assets: `site/assets/mark.svg` (logo mark), self-hosted Hedvig Sans and Hedvig Serif fonts, hero and section photography (`hero.jpg`, `morning.jpg`, `passage.jpg`), and the hero animation. Do not change the logo mark without owner approval. Owner decision (2026-12-22): the sailboat artwork and hero animation may be replaced, but only by artwork with at least the same striking, memorable "wow" quality. A replacement must be a step up in impact, never a downgrade to generic visuals.
 - Copy: may be rewritten, cut and merged freely, provided every factual commitment survives (price shown before work begins, the four-step method, honest labelling of illustrations) and no new claims are added.
-- Money figures display in the visitor's local currency.
+- Money figures, if any return, display in the visitor's local currency.
 
 ## Evidence on Hand
 

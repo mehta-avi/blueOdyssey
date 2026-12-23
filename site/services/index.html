@@ -11,7 +11,7 @@
 <meta property="og:site_name" content="Blue Odyssey">
 <meta property="og:title" content="Services: what AI delivers | Blue Odyssey">
 <meta property="og:description" content="Four areas where Blue Odyssey puts AI to work, as one partner from strategy through build and integration to handover.">
-<meta property="og:image" content="../assets/hero.jpg">
+<meta property="og:image" content="../assets/quartet-2400.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/fonts/hedvig-serif.woff2" as="font" type="font/woff2" crossorigin>
@@ -38,7 +38,7 @@
 <body class="pg-services">
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="top" id="top">
+<header class="top solid" id="top">
   <a class="brand" href="../index.html">
     <svg viewBox="0 0 24 28" aria-hidden="true"><path d="M11 2C10 11 7 17 2 21c3-1 6-1 9 0zM13 0c5 8 8 14 9 21-3-1-6-1-9 0zM1 24c7 2 15 2 22 0-1 2-3 3.5-5 4H7c-3-.5-5-2-6-4z"/></svg>
     Blue Odyssey
@@ -56,60 +56,69 @@
 
 <main id="main">
 
-<section class="page-hero" aria-labelledby="ph-title">
-  <picture class="page-hero-art">
-    <source media="(max-width: 640px)" srcset="../assets/page-services-m.webp" width="780" height="1120">
-    <source type="image/webp" srcset="../assets/page-services-1280.webp 1280w, ../assets/page-services-1920.webp 1920w" sizes="100vw">
-    <img src="../assets/hero.jpg" alt="" width="2880" height="1800" fetchpriority="high" decoding="async">
-  </picture>
-  <div class="page-hero-text wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li aria-current="page">Services</li></ol></nav>
+<!-- Head: lean, on porcelain. The Quartet below is the page's art. -->
+<div class="q-stage">
+<section class="q-head wrap" aria-labelledby="ph-title">
+  <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li aria-current="page">Services</li></ol></nav>
+  <div class="q-head-row">
     <h1 id="ph-title">What AI delivers.</h1>
-    <p class="page-hero-lede">One partner, not several specialist hires and vendors: by project or ongoing.</p>
   </div>
 </section>
 
-<!-- The four services: what AI delivers. Each row links to its detail page. -->
-<section class="svc-list" id="solutions" aria-label="The four services">
-  <div class="wrap">
-    <article class="svc" id="ai" data-service="ai-technology" aria-labelledby="svc-ai">
-      <h2 id="svc-ai"><a href="ai-technology.html">AI &amp; Technology Implementation</a></h2>
-      <p class="svc-pitch">AI where it creates value, integrated with the tools you use.</p>
-      <ul>
-        <li>AI opportunity assessment</li>
-        <li>Business-specific AI assistants with human oversight</li>
-        <li>Document automation, knowledge systems and training</li>
-      </ul>
-    </article>
-    <article class="svc" id="growth" data-service="growth-marketing" aria-labelledby="svc-growth">
-      <h2 id="svc-growth"><a href="growth-marketing.html">Business Growth &amp; Marketing</a></h2>
-      <p class="svc-pitch">Every enquiry followed up; every campaign traced to its customers.</p>
-      <ul>
-        <li>CRM workflows and follow-up automation</li>
-        <li>Lead generation and conversion optimization</li>
-        <li>Pipeline and campaign dashboards</li>
-      </ul>
-    </article>
-    <article class="svc" id="operations" data-service="operations" aria-labelledby="svc-operations">
-      <h2 id="svc-operations"><a href="operations.html">Operations &amp; Business Efficiency</a></h2>
-      <p class="svc-pitch">Less manual work, and fewer processes that depend on one person.</p>
-      <ul>
-        <li>Workflow automation and system integration</li>
-        <li>Digital SOPs and clear task ownership</li>
-        <li>Quotation, invoicing and receivables workflows</li>
-      </ul>
-    </article>
-    <article class="svc" id="intelligence" data-service="business-intelligence" aria-labelledby="svc-intelligence">
-      <h2 id="svc-intelligence"><a href="business-intelligence.html">Business Intelligence &amp; Decision-Making</a></h2>
-      <p class="svc-pitch">One view of performance, with problems flagged early.</p>
-      <ul>
-        <li>Executive dashboards and automated reporting</li>
-        <li>Customer and margin profitability analysis</li>
-        <li>Sales forecasting and proactive alerts</li>
-      </ul>
-    </article>
-  </div>
+<!-- The Quartet: one seascape hung as four panels, first light to evening. Each panel is its service's link. -->
+<section class="quartet" id="solutions" aria-label="The four services">
+  <ol>
+    <li id="ai" data-service="ai-technology">
+      <a class="q-panel" href="ai-technology.html">
+        <picture>
+          <source media="(max-width: 640px)" srcset="../assets/quartet-ai-strip.webp" width="1200" height="700">
+          <img src="../assets/quartet-ai-600.webp" srcset="../assets/quartet-ai-600.webp 600w, ../assets/quartet-ai-1200.webp 1200w" sizes="52vh" alt="" width="1200" height="2000" decoding="async">
+        </picture>
+        <span class="q-text">
+          <h2 class="q-name">AI &amp; Technology<span class="visually-hidden"> Implementation</span></h2>
+          <span class="q-more"><span><span class="q-line">Where AI creates value, integrated with your tools.</span><span class="q-arrow" aria-hidden="true"></span></span></span>
+        </span>
+      </a>
+    </li>
+    <li id="growth" data-service="growth-marketing">
+      <a class="q-panel" href="growth-marketing.html">
+        <picture>
+          <source media="(max-width: 640px)" srcset="../assets/quartet-growth-strip.webp" width="1200" height="700">
+          <img src="../assets/quartet-growth-600.webp" srcset="../assets/quartet-growth-600.webp 600w, ../assets/quartet-growth-1200.webp 1200w" sizes="52vh" alt="" width="1200" height="2000" decoding="async">
+        </picture>
+        <span class="q-text">
+          <h2 class="q-name"><span class="visually-hidden">Business </span>Growth &amp; Marketing</h2>
+          <span class="q-more"><span><span class="q-line">Every enquiry followed up; every campaign traced.</span><span class="q-arrow" aria-hidden="true"></span></span></span>
+        </span>
+      </a>
+    </li>
+    <li id="operations" data-service="operations">
+      <a class="q-panel" href="operations.html">
+        <picture>
+          <source media="(max-width: 640px)" srcset="../assets/quartet-ops-strip.webp" width="1200" height="700">
+          <img src="../assets/quartet-ops-600.webp" srcset="../assets/quartet-ops-600.webp 600w, ../assets/quartet-ops-1200.webp 1200w" sizes="52vh" alt="" width="1200" height="2000" decoding="async">
+        </picture>
+        <span class="q-text">
+          <h2 class="q-name">Operations<span class="visually-hidden"> &amp; Business Efficiency</span></h2>
+          <span class="q-more"><span><span class="q-line">Less manual work, less depending on one person.</span><span class="q-arrow" aria-hidden="true"></span></span></span>
+        </span>
+      </a>
+    </li>
+    <li id="intelligence" data-service="business-intelligence">
+      <a class="q-panel" href="business-intelligence.html">
+        <picture>
+          <source media="(max-width: 640px)" srcset="../assets/quartet-bi-strip.webp" width="1200" height="700">
+          <img src="../assets/quartet-bi-600.webp" srcset="../assets/quartet-bi-600.webp 600w, ../assets/quartet-bi-1200.webp 1200w" sizes="52vh" alt="" width="1200" height="2000" decoding="async">
+        </picture>
+        <span class="q-text">
+          <h2 class="q-name"><span class="visually-hidden">Business </span>Intelligence<span class="visually-hidden"> &amp; Decision-Making</span></h2>
+          <span class="q-more"><span><span class="q-line">One view of performance, problems flagged early.</span><span class="q-arrow" aria-hidden="true"></span></span></span>
+        </span>
+      </a>
+    </li>
+  </ol>
 </section>
+</div>
 
 <section class="closing" aria-labelledby="closing-title">
   <div class="wrap">

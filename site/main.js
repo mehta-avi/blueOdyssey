@@ -67,51 +67,64 @@ if (header && menu) {
 }
 
 /* ---- Scenarios ----------------------------------------------------- */
+/* Each scenario is one moment played two ways. today: [time or "", phrase,
+   fails?] (a time only where the moment has one); todayOut: the cost;
+   ours: [time, phrase]; oursOut: what changes; build; measure.          */
 const areas = [
   { name: "Customer acquisition", line: "A new enquiry arrives on a Tuesday evening.",
-    impact: "Enquiries aren’t followed up consistently, so qualified opportunities go cold.",
-    intervention: "CRM setup, lead assignment, reminders and follow-up automation.",
-    measure: "Response time, follow-up completion and conversion rate.",
-    now: [["7:40 pm", "The enquiry lands in a shared inbox."], ["Wednesday", "Two colleagues each assume the other replied."], ["Friday", "A callback. The prospect chose another supplier."]],
-    then: [["7:41 pm", "Acknowledged and assigned to a named owner."], ["7:45 pm", "The prospect books a call from your calendar."], ["Wednesday", "Your team joins the call already briefed."]] },
+    today: [["7:40 pm", "It lands in a shared inbox"], ["", "Each assumes the other replied"], ["By Friday", "They chose another supplier", 1]],
+    todayOut: "Qualified opportunities go cold.",
+    ours: [["7:41 pm", "Acknowledged, assigned to an owner"], ["7:45 pm", "They book a call from your calendar"], ["Wednesday", "Your team joins already briefed"]],
+    oursOut: "Every enquiry answered, owned and followed up.",
+    build: "CRM setup, lead assignment, reminders and follow-up automation.",
+    measure: "Response time, follow-up completion and conversion rate." },
   { name: "Marketing performance", line: "Month end: did the marketing work?",
-    impact: "Budget follows assumption, and underperforming channels keep receiving spend.",
-    intervention: "Campaign tracking, CRM attribution and one view from channel to customer.",
-    measure: "Cost per qualified lead, acquisition cost by channel, marketing-sourced revenue.",
-    now: [["The numbers", "Clicks and impressions across four dashboards."], ["The question", "No one knows which became customers."], ["The decision", "The budget is renewed on assumption."]],
-    then: [["The numbers", "One view tracing each customer to its channel."], ["The question", "Revenue or just attention: now you can tell."], ["The decision", "Budget moves toward what performs."]] },
+    today: [["", "Clicks and impressions across four dashboards"], ["", "No one knows which became customers", 1], ["", "Budget renewed on assumption"]],
+    todayOut: "Underperforming channels keep receiving spend.",
+    ours: [["The numbers", "Each customer traced to its channel"], ["The question", "Revenue or attention: now you can tell"], ["The decision", "Budget moves toward what performs"]],
+    oursOut: "Budget follows performance, not assumption.",
+    build: "Campaign tracking, CRM attribution and one view from channel to customer.",
+    measure: "Cost per qualified lead, acquisition cost by channel, marketing-sourced revenue." },
   { name: "Operational continuity", line: "The only person who knows the process is on leave.",
-    impact: "Work stalls without key people, errors rise, and growth stops at their capacity.",
-    intervention: "Standardized processes, digital SOPs and workflow automation, with clear task ownership.",
-    measure: "Cycle time, error and rework rates, processes running without escalation.",
-    now: [["Morning", "An order stalls. Its steps are undocumented."], ["Midday", "Colleagues call them on leave for help."], ["Evening", "The order goes out late, with an error."]],
-    then: [["Morning", "The order follows a documented, automated workflow."], ["Midday", "An exception is flagged, with handling guidance."], ["Evening", "Everything dispatched. Nobody’s leave interrupted."]] },
-  { name: "Customer experience", line: "A long-standing customer gets in touch with a problem.",
-    impact: "Scattered history and slow, inconsistent replies put loyal customers at risk.",
-    intervention: "One customer history, AI-assisted routine replies, clear escalation to your team.",
-    measure: "First response time, resolution time, repeat contacts and customer retention.",
-    now: [["First", "They explain the issue twice, to two people."], ["Next", "Your team digs through email for their history."], ["Finally", "Resolved, but they feel like a ticket number."]],
-    then: [["First", "Their history is ready the moment they call."], ["Next", "AI drafts routine replies; others reach a person."], ["Finally", "Your team has time for what matters."]] },
+    today: [["", "An order stalls on undocumented steps", 1], ["", "Colleagues call them on leave"], ["", "It goes out late, with an error"]],
+    todayOut: "Errors rise; growth stops at their capacity.",
+    ours: [["Morning", "Runs on a documented, automated workflow"], ["Midday", "An exception is flagged, with guidance"], ["Evening", "All dispatched. Nobody’s leave interrupted."]],
+    oursOut: "Work keeps moving, with clear ownership.",
+    build: "Standardized processes, digital SOPs and workflow automation, with clear task ownership.",
+    measure: "Cycle time, error and rework rates, processes running without escalation." },
+  { name: "Customer experience", line: "A long-standing customer has a problem.",
+    today: [["", "Explained twice, to two people"], ["", "Their history dug out of email"], ["", "Resolved, yet they feel like a ticket number", 1]],
+    todayOut: "Loyal customers put at risk.",
+    ours: [["First", "Their history is ready as they call"], ["Next", "AI drafts routine replies; others reach a person"], ["Finally", "Your team has time for what matters"]],
+    oursOut: "One history, consistent replies, a person when it matters.",
+    build: "One customer history, AI-assisted routine replies, clear escalation to your team.",
+    measure: "First response time, resolution time, repeat contacts and customer retention." },
   { name: "Financial workflows", line: "It’s the last day of the month.",
-    impact: "Cash arrives late, and month-end reporting comes too late to inform decisions.",
-    intervention: "Automated invoicing and approvals, payment monitoring and follow-ups, automated reporting.",
-    measure: "Job completion to invoice, days sales outstanding, time to close the month.",
-    now: [["Invoices", "Typed by hand from job notes."], ["Late payments", "Chased when someone remembers."], ["The report", "Two weeks later, too late to act."]],
-    then: [["Invoices", "Prepared as each job completes, ready to approve."], ["Late payments", "Followed up courteously, on schedule."], ["The report", "Ready next morning, in plain language."]] },
+    today: [["", "Invoices typed by hand from job notes"], ["", "Late payments chased when someone remembers"], ["", "The report, weeks too late", 1]],
+    todayOut: "Cash arrives late; reports come too late to decide.",
+    ours: [["Invoices", "Prepared as jobs complete, ready to approve"], ["Late payments", "Followed up courteously, on schedule"], ["The report", "Ready next morning, in plain language"]],
+    oursOut: "Invoiced on completion, reported next morning.",
+    build: "Automated invoicing and approvals, payment monitoring and follow-ups, automated reporting.",
+    measure: "Job completion to invoice, days sales outstanding, time to close the month." },
   { name: "Business intelligence", line: "A simple question: how is the business doing?",
-    impact: "Disconnected data, decisions on intuition, and problems found only once costly.",
-    intervention: "Executive dashboards fed by your existing tools, with alerts when indicators change.",
-    measure: "Reporting lead time, data accuracy and how early issues are caught.",
-    now: [["Where you look", "Five systems, two spreadsheets and a group chat."], ["What you find", "Three different answers."], ["What you do", "Rely on intuition, and find out later."]],
-    then: [["Where you look", "One dashboard, fed by the tools you use."], ["What you find", "One answer, and what changed since last week."], ["What you do", "Act on an alert while it’s small."]] },
+    today: [["", "Five systems, two spreadsheets, a group chat"], ["", "Three different answers", 1], ["", "Gut feel, found out later"]],
+    todayOut: "Problems found only once they’re costly.",
+    ours: [["Where you look", "One dashboard, fed by your tools"], ["What you find", "One answer, plus what changed this week"], ["What you do", "Act on an alert while it’s small"]],
+    oursOut: "Problems caught while they’re small.",
+    build: "Executive dashboards fed by your existing tools, with alerts when indicators change.",
+    measure: "Reporting lead time, data accuracy and how early issues are caught." },
 ];
 /* <div class="picker"> renders all six scenarios; data-scenarios="2,4,0"
-   limits and orders them.                                              */
-const side = (cls, title, rows) =>
-  `<div class="lane ${cls}"><h4>${title}</h4><ol class="track">${rows.map(([t, x]) => `<li><small>${t}</small><span>${x}</span></li>`).join("")}</ol></div>`;
-const frame = a => `<dl class="frame">${[["What it costs", a.impact], ["What we would build", a.intervention], ["How we would measure it", a.measure]]
-  .map(([t, d]) => `<div><dt>${t}</dt><dd>${d}</dd></div>`).join("")}</dl>`;
-const full = a => `<h3>${a.line}</h3><div class="lanes">${side("now", "Before", a.now)}${side("then", "With AI", a.then)}</div>${frame(a)}`;
+   limits and orders them. Each renders as two lanes: Today (breaks at the
+   failure point, ends in its cost) and With Blue Odyssey (unbroken, ends
+   in what changes), then what we would build and how we would measure.  */
+const lane = (kind, tag, steps, out, id) => {
+  const broke = steps.findIndex(s => s[2]);
+  return `<div class="lane lane-${kind}"><p class="lane-tag" id="${id}">${tag}</p><ol aria-labelledby="${id}">${steps.map(([t, x, f], i) =>
+    `<li style="--i:${i}"${f ? ' class="fail"' : broke > -1 && i > broke ? ' class="after"' : ""}>${t ? `<small>${t}</small>` : ""}<span>${x}</span>${f ? '<span class="visually-hidden"> (where it breaks)</span>' : ""}</li>`).join("")}</ol><p class="out">${out}</p></div>`;
+};
+const full = (a, id) => `<h3>${a.line}</h3><div class="lanes">${lane("today", "Today", a.today, a.todayOut, `${id}-t`)}${lane("ours", "With Blue Odyssey", a.ours, a.oursOut, `${id}-o`)}</div>`
+  + `<dl class="build"><div><dt>What we’d build</dt><dd>${a.build}</dd></div><div><dt>How we’d measure it</dt><dd>${a.measure}</dd></div></dl>`;
 
 $$(".picker").forEach((picker, p) => {
   const list = $(".areas", picker), story = $(".story", picker);
@@ -126,7 +139,7 @@ $$(".picker").forEach((picker, p) => {
     tabs.forEach((t, j) => { t.setAttribute("aria-selected", j === k); t.tabIndex = j === k ? 0 : -1; });
     story.setAttribute("aria-labelledby", tabs[k].id);
     story.classList.toggle("swap", !!animate);
-    story.innerHTML = full(a);
+    story.innerHTML = full(a, story.id);
     if (animate) track("Scenario View", { scenario: a.name });
   };
   list.addEventListener("click", e => { const t = e.target.closest("button"); if (t) show(tabs.indexOf(t), true); });
@@ -154,54 +167,6 @@ if (flowSection) {
     section.classList.toggle("is-ai", ai);
     flowStatus.textContent = ai ? "Showing the workflow with AI." : "Showing the workflow before.";
   });
-}
-
-/* ---- Cost of repetitive work --------------------------------------- */
-/* Money is shown in the visitor's own currency, chosen from the region of
-   their browser language. Nothing here leaves the page.               */
-// Repetitive-work cost: hours a year, their labor value and the share that might be recovered.
-function figures(people, hours, rate, share) {
-  const annual = people * hours * 52, value = annual * rate;
-  return { hours: annual, value, recovered: value * share / 100 };
-}
-const euro = "AT BE CY DE EE ES FI FR GR HR IE IT LT LU LV MT NL PT SI SK".split(" ");
-const currencies = { US: "USD", GB: "GBP", CA: "CAD", AU: "AUD", NZ: "NZD", IN: "INR", SG: "SGD", AE: "AED", ZA: "ZAR", CH: "CHF",
-  JP: "JPY", HK: "HKD", SE: "SEK", NO: "NOK", DK: "DKK", PL: "PLN", CZ: "CZK", IL: "ILS", MX: "MXN", BR: "BRL", SA: "SAR", MY: "MYR", PH: "PHP", CN: "CNY", KR: "KRW" };
-function localCurrency() {
-  try {
-    const region = new Intl.Locale(navigator.language || "en-US").maximize().region;
-    return euro.includes(region) ? "EUR" : currencies[region] || "USD";
-  } catch { return "USD"; }
-}
-const calc = $("#calc");
-if (calc) {
-  const currency = localCurrency();
-  const num = new Intl.NumberFormat(undefined, { maximumFractionDigits: 0 });
-  let money;
-  try { money = new Intl.NumberFormat(undefined, { style: "currency", currency, maximumFractionDigits: 0 }); }
-  catch { money = new Intl.NumberFormat(undefined, { style: "currency", currency: "USD", maximumFractionDigits: 0 }); }
-  const cur = $("#calc-cur");
-  if (cur) cur.textContent = `(${currency})`;
-  const read = f => {
-    const v = parseFloat(f?.value);
-    return Number.isFinite(v) ? Math.min(Math.max(v, f.min === "" ? -Infinity : +f.min), f.max === "" ? Infinity : +f.max) : 0;
-  };
-  const put = (id, text) => { const el = $(id); if (el) el.textContent = text; };
-  let calcTimer;
-  const recalc = () => {
-    const [people, hours, rate, share] = ["people", "hours", "rate", "share"].map(n => read(calc.elements[n]));
-    const r = figures(people, hours, rate, share);
-    put("#calc-hours", num.format(r.hours));
-    put("#calc-value", money.format(r.value));
-    put("#calc-recovered", money.format(r.recovered));
-  };
-  calc.addEventListener("input", () => {
-    recalc();
-    clearTimeout(calcTimer);
-    calcTimer = setTimeout(() => { if (first("calc")) track("Calculator Use"); }, 1500);
-  });
-  calc.addEventListener("submit", e => e.preventDefault());
-  recalc();
 }
 
 /* ---- Booking link -------------------------------------------------- */
