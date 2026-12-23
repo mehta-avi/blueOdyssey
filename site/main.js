@@ -98,46 +98,46 @@ if (header && menu) {
    ours: [time, phrase]; oursOut: what changes; build; measure.          */
 const areas = [
   { name: "Missed inquiries", line: "A new inquiry arrives on a Tuesday evening.",
-    today: [["7:40 pm", "It lands in a shared inbox"], ["", "Each assumes the other replied"], ["By Friday", "They chose another supplier", 1]],
-    todayOut: "Qualified opportunities go cold.",
-    ours: [["7:41 pm", "Acknowledged, assigned to an owner"], ["7:45 pm", "They book a call from your calendar"], ["Wednesday", "Your team joins already briefed"]],
-    oursOut: "Every inquiry answered, owned and followed up.",
-    build: "Every inquiry answered and given an owner, with reminders and follow-ups sent for you.",
+    today: [["7:40 pm", "It lands in a shared inbox"], ["", "Everyone assumes someone else replied"], ["By Friday", "They chose another supplier", 1]],
+    todayOut: "A good lead goes cold.",
+    ours: [["7:41 pm", "A quick reply, and one person put in charge"], ["7:45 pm", "They book a call from your calendar"], ["Wednesday", "Your team joins knowing the details"]],
+    oursOut: "Set up so each inquiry gets a reply, an owner and a follow-up.",
+    build: "Automatic replies, one named person for each inquiry, and reminders and follow-ups sent for you.",
     measure: "How fast you reply, how many leads get followed up, and how many become customers." },
   { name: "Marketing spend", line: "Month end: did the marketing work?",
-    today: [["", "Clicks and impressions across four dashboards"], ["", "No one knows which became customers", 1], ["", "Budget renewed on assumption"]],
+    today: [["", "Clicks and views spread across four different reports"], ["", "No one knows which became customers", 1], ["", "The same budget, renewed on a hunch"]],
     todayOut: "Money keeps going to marketing that doesn’t work.",
-    ours: [["The numbers", "Each customer traced to where they found you"], ["The question", "Revenue or attention: now you can tell"], ["The decision", "Budget moves toward what performs"]],
-    oursOut: "Budget follows performance, not assumption.",
+    ours: [["The numbers", "Each customer traced to where they found you"], ["The question", "Sales or just clicks: now you can tell"], ["The decision", "You move money to what brings customers"]],
+    oursOut: "Spending decided by what brings customers, not by hunches.",
     build: "Tracking that links each customer to the campaign that brought them in, all in one view.",
-    measure: "What each good lead costs, what each new customer costs by channel, and revenue from marketing." },
+    measure: "What each good lead costs, what each new customer costs from each source, and the sales marketing brings in." },
   { name: "Someone’s away", line: "The only person who knows the process is on leave.",
-    today: [["", "An order stalls on undocumented steps", 1], ["", "Colleagues call them on leave"], ["", "It goes out late, with an error"]],
+    today: [["", "An order stalls on steps nobody wrote down", 1], ["", "Colleagues call them on leave"], ["", "It goes out late, with an error"]],
     todayOut: "Mistakes creep in; growth stops at what one person can do.",
-    ours: [["Morning", "Runs on a documented, automated workflow"], ["Midday", "An exception is flagged, with guidance"], ["Evening", "All dispatched. Nobody’s leave interrupted."]],
-    oursOut: "Work keeps moving, with clear ownership.",
+    ours: [["Morning", "Orders follow written-down steps, routine parts automated"], ["Midday", "An unusual order is flagged, with notes on what to do"], ["Evening", "Orders shipped. Nobody’s leave interrupted."]],
+    oursOut: "Built so work keeps moving, with someone clearly in charge of each task.",
     build: "Processes written down and automated, with a clear owner for every task.",
     measure: "How long work takes, how often it’s redone, and how much runs without a call for help." },
   { name: "Customer service", line: "A long-standing customer has a problem.",
-    today: [["", "Explained twice, to two people"], ["", "Their history dug out of email"], ["", "Resolved, yet they feel like a ticket number", 1]],
+    today: [["", "Explained twice, to two people"], ["", "Their history dug out of email"], ["", "Sorted, yet they feel like just a number", 1]],
     todayOut: "Loyal customers put at risk.",
-    ours: [["First", "Their history is ready as they call"], ["Next", "AI drafts routine replies; others reach a person"], ["Finally", "Your team has time for what matters"]],
+    ours: [["First", "Their history is ready as they call"], ["Next", "AI drafts simple replies; the rest reach a person"], ["Finally", "Your team has time for what matters"]],
     oursOut: "One history, consistent replies, a person when it matters.",
-    build: "One history for each customer, AI help with routine replies, and a clear handoff to your team.",
-    measure: "How fast you first reply, how fast problems are solved, repeat contacts, and how many customers stay." },
+    build: "One history for each customer, AI help with routine replies, and a clear way to hand customers to your team.",
+    measure: "How fast you first reply, how fast problems are solved, how often customers have to get back in touch, and how many stay." },
   { name: "Invoices and cash", line: "It’s the last day of the month.",
     today: [["", "Invoices typed by hand from job notes"], ["", "Late payments chased when someone remembers"], ["", "The report, weeks too late", 1]],
     todayOut: "Cash arrives late; reports come too late to decide.",
-    ours: [["Invoices", "Prepared as jobs complete, ready to approve"], ["Late payments", "Followed up courteously, on schedule"], ["The report", "Ready next morning, in plain language"]],
-    oursOut: "Invoiced on completion, reported next morning.",
-    build: "Invoices prepared for approval, late payments followed up for you, and reports that write themselves.",
-    measure: "Time from finished job to invoice, how quickly customers pay, and time to close the month." },
+    ours: [["Invoices", "Prepared as jobs complete, ready to approve"], ["Late payments", "Polite reminders, sent on schedule"], ["The report", "Ready next morning, in plain language"]],
+    oursOut: "Set up to invoice as jobs finish and report the next morning.",
+    build: "Invoices prepared for approval, reminders for late payments, and month-end reports drafted automatically.",
+    measure: "Time from finished job to invoice, how quickly customers pay, and how long month-end takes." },
   { name: "Knowing your numbers", line: "A simple question: how is the business doing?",
-    today: [["", "Five systems, two spreadsheets, a group chat"], ["", "Three different answers", 1], ["", "Gut feel, found out later"]],
+    today: [["", "Five systems, two spreadsheets, a group chat"], ["", "Three different answers", 1], ["", "Decided on gut feel, regretted later"]],
     todayOut: "Problems found only once they’re costly.",
-    ours: [["Where you look", "One dashboard, fed by your tools"], ["What you find", "One answer, plus what changed this week"], ["What you do", "Act on an alert while it’s small"]],
-    oursOut: "Problems caught while they’re small.",
-    build: "One dashboard fed by the tools you already use, with alerts when a number changes.",
+    ours: [["Where you look", "One screen, fed by your tools"], ["What you find", "One answer, plus what changed this week"], ["What you do", "An alert, acted on while the problem is small"]],
+    oursOut: "Built to catch problems while they’re small.",
+    build: "One screen for your key numbers, fed by the tools you already use, with alerts when a number changes.",
     measure: "How quickly reports are ready, how accurate the numbers are, and how early problems are caught." },
 ];
 /* <div class="picker"> renders all six scenarios; data-scenarios="2,4,0"
@@ -191,7 +191,7 @@ if (flowSection) {
     if (e.target.name !== "flow-state") return;
     const ai = e.target.value === "ai";
     section.classList.toggle("is-ai", ai);
-    flowStatus.textContent = ai ? "Showing the workflow with AI." : "Showing the workflow before.";
+    flowStatus.textContent = ai ? "Showing the order with AI." : "Showing the order before.";
   });
 }
 
@@ -214,9 +214,9 @@ if (form) {
     email: f.value ? "That email doesn’t look quite right. Check it reads like name@company.com." : "Please add your business email.",
     company: "Please add your company name.",
     website: "That website address doesn’t look quite right. Try the form company.com.",
-    challenge: "Please choose your main challenge, or “Something else”.",
+    challenge: "Please choose what’s frustrating you most, or “Something else”.",
   })[f.id] || "Please check this field.";
-  const labelOf = f => words($(`label[for="${f.id}"]`, form) || f, 60).replace(/\s*\(optional\)$/, "");
+  const labelOf = f => words($(`label[for="${f.id}"]`, form) || f, 60).replace(/\s*\(optional\)$/, "").replace(/[?.]$/, "");
   const setError = (f, message) => {
     const err = $(`#${f.id}-error`);
     const ids = (f.getAttribute("aria-describedby") || "").split(" ").filter(id => id && id !== err?.id);
