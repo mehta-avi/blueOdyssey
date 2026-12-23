@@ -91,11 +91,14 @@ body.page{padding-top:var(--top-h,76px)}
 .scenarios{padding-block:var(--space);background:var(--linen)}
 
 /* ---- How we work ------------------------------------------------------ */
-/* passage.jpg is only 1.6:1, so this hero runs taller and keeps the sky in view */
-.pg-work .page-hero{min-height:max(560px,min(88svh,60vw))}
-.pg-work .page-hero-art img{object-position:50% 85%}
-/* a soft mist over the dark headland, only behind the title and lede (keeps them at 4.5:1) */
-.pg-work .page-hero::before{background:radial-gradient(ellipse 58% 70% at 18% 26%,rgb(240 238 233/.72) 0%,rgb(240 238 233/.5) 55%,rgb(240 238 233/0) 100%)}
+/* the title and lede sit on open sky, clear of the headlands: the page ground continues the
+   painting's pale sky (same tone), and the art runs full width beneath, cropped from the bottom
+   so the boat stays whole */
+.pg-work .page-hero{flex-direction:column;min-height:0;background:var(--porcelain)}
+.pg-work .page-hero::before{display:none}
+.pg-work .page-hero-text{padding-bottom:0}
+.pg-work .page-hero-art{position:relative;inset:auto;z-index:auto;order:2;display:block;width:100%;height:clamp(420px,44vw,880px);overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 14%);mask-image:linear-gradient(transparent,#000 14%)}
+.pg-work .page-hero-art img{position:absolute;inset:0;object-position:50% 100%}
 /* the four stages sit on one course line, read left to right; the line is plotted once as it scrolls in */
 .pg-work .method{padding-block:var(--space);background:var(--porcelain)}
 .pg-work .method h2{max-width:12em;margin-bottom:clamp(48px,5.5vw,88px);font-size:clamp(36px,4.4vw,68px)}
@@ -153,7 +156,7 @@ body.page{padding-top:var(--top-h,76px)}
 
 @media(max-width:1000px){
   /* below desktop the boat and headlands sit right under the lede: a soft mist down to just past the text keeps it at 4.5:1 */
-  .page-hero::before,.pg-work .page-hero::before{background:linear-gradient(180deg,rgb(240 238 233/.5) 0%,rgb(240 238 233/.64) 60%,rgb(240 238 233/0) 82%)}
+  .page-hero::before{background:linear-gradient(180deg,rgb(240 238 233/.5) 0%,rgb(240 238 233/.64) 60%,rgb(240 238 233/0) 82%)}
   .sec-head,.method .wrap,.inquire .wrap{grid-template-columns:minmax(0,1fr)}
   .course{grid-template-columns:minmax(0,1fr);grid-template-rows:none;gap:0}
   .course::before{display:none}
@@ -170,11 +173,8 @@ body.page{padding-top:var(--top-h,76px)}
 }
 @media(max-width:640px){
   /* the passage art is too narrow to keep the boat clear of the text on phones: stack it, text on the page ground, art in full below */
-  .pg-work .page-hero{flex-direction:column;min-height:0;background:var(--porcelain)}
-  .pg-work .page-hero::before{display:none}
   .pg-work .page-hero-text{padding-bottom:clamp(28px,8vw,40px)}
-  .pg-work .page-hero-art{display:block;position:relative;inset:auto;z-index:auto;order:2;width:100%;aspect-ratio:4/3}
-  .pg-work .page-hero-art{overflow:hidden}
+  .pg-work .page-hero-art{height:auto;aspect-ratio:4/3;-webkit-mask-image:none;mask-image:none}
   .pg-work .page-hero-art img{position:absolute;inset:0;object-position:50% 82%}
   /* the longer service titles run to three lines: a taller hero keeps the hull below the lede */
   .pg-service .page-hero{min-height:max(600px,74svh)}
@@ -211,25 +211,27 @@ body.page{padding-top:var(--top-h,76px)}
 .pg-service .svc-group:last-of-type{border-bottom:1px solid var(--greige)}
 .pg-service .svc-group h3{display:flex;align-items:baseline;gap:20px;align-self:start;font-size:clamp(26px,2.4vw,38px);line-height:1.12;letter-spacing:-.022em;scroll-margin-top:calc(var(--top-h,76px) + 40px)}
 .pg-service .svc-group h3 .svc-n{transform:translateY(-.4em)}
-.pg-service .svc-builds{list-style:none;padding:0;margin:0}
-.pg-service .svc-builds li{padding:10px 0;font-size:clamp(18px,1.35vw,20px);line-height:1.4;color:var(--ink)}
-.pg-service .svc-why{margin-top:clamp(16px,1.6vw,24px)}
-.pg-service .svc-why summary{display:inline-flex;align-items:center;gap:12px;min-height:44px;cursor:pointer;list-style:none;font:15px/1.4 var(--sans);letter-spacing:.01em;color:var(--sage);transition:color .3s}
-.pg-service .svc-why summary::-webkit-details-marker{display:none}
-.pg-service .svc-why summary::after{content:"+";font:20px/1 var(--sans);display:inline-block;transition:transform .3s var(--ease,ease)}
-.pg-service .svc-why[open] summary::after{transform:rotate(45deg)}
-.pg-service .svc-why summary:hover{color:var(--ink)}
-.pg-service .svc-why summary:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-.pg-service .svc-pairs{list-style:none;padding:8px 0 0;margin:0}
-.pg-service .svc-pairs li{display:grid;grid-template-columns:minmax(0,1fr);gap:2px;padding:12px 0;border-top:1px solid var(--linen);font-size:15px;line-height:1.5;color:var(--sage)}
-.pg-service .svc-pb{font-size:13px;letter-spacing:.04em;color:var(--sage)}
-.pg-service .svc-p{color:var(--graphite)}
-.pg-service .svc-o{color:var(--navy)}
-.pg-service .svc-arrow{margin-right:.4em;color:var(--sage)}
+/* problems first: each row reads problem, then what we build; one quiet column head above the spread */
+.pg-service .svc-cols{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:0 clamp(40px,6vw,120px);padding-bottom:16px}
+.pg-service .svc-cols p{grid-column:2;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:0 clamp(24px,2.6vw,44px)}
+.pg-service .svc-cols span{font:500 13px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--sage)}
+.pg-service .svc-cols span+span{color:var(--navy)}
+.pg-service .svc-rows{list-style:none;padding:0;margin:0}
+.pg-service .svc-rows li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:4px clamp(24px,2.6vw,44px);align-items:baseline;padding:14px 0;border-top:1px solid var(--linen)}
+.pg-service .svc-rows li:first-child{border-top:0;padding-top:4px}
+.pg-service .svc-p{font:clamp(18px,1.35vw,21px)/1.35 var(--serif);letter-spacing:-.01em;color:var(--ink)}
+.pg-service .svc-fix{font-size:clamp(16px,1.15vw,18px);line-height:1.45;color:var(--graphite)}
+.pg-service .svc-arrow{display:none;margin-right:.45em;color:var(--slate)}
 .pg-service .method-line{padding-top:clamp(28px,3vw,44px)}
-@media(prefers-reduced-motion:reduce){.pg-service .svc-why summary::after{transition:none}}
 @media(max-width:1000px){
-  .pg-service .svc-group{grid-template-columns:minmax(0,1fr)}
+  .pg-service .svc-group,.pg-service .svc-cols{grid-template-columns:minmax(0,1fr)}
+  .pg-service .svc-cols p{grid-column:1}
+}
+/* phones: each problem sits above its fix, joined by an arrow; the column head is no longer needed */
+@media(max-width:640px){
+  .pg-service .svc-cols{display:none}
+  .pg-service .svc-rows li{grid-template-columns:minmax(0,1fr);padding:16px 0}
+  .pg-service .svc-arrow{display:inline}
 }
 @media(max-width:760px){
   .pg-service .svc-hero{grid-template-columns:minmax(0,1fr);gap:32px;padding-bottom:var(--space-s)}

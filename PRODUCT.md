@@ -28,7 +28,8 @@ Decided (2026-12-22): the site leads with the AI consultancy identity. AI is the
 
 - Engagement method (four steps, each with a deliverable): Discover & Diagnose → Prioritize & Strategize → Build & Integrate → Measure & Optimize.
 - Engagement commitments stated on the site: scope and success measures agreed before work starts; price shown before work begins; software and third-party costs explained up front; testing and acceptance criteria; documentation, training and handover; support defined separately and only if wanted.
-- Entry point: a Growth Assessment conversation. Whether it is free or paid, and its scope, is undecided (`TODO(offer)`).
+- Entry point: the Growth Assessment, a free 30-minute call (owner decision, 2026-12-24). It is a conversation, not a sales pitch: we find where the business is losing leads, hours or money and point to the most valuable first fix. We reply to inquiries within one business day.
+- Audience (owner decision, 2026-12-24): small businesses that know AI could help but don't know how to implement it. Plain words over consultant terms. All four services stay, to show range. No starting price is published (pricing is case by case); the price is agreed before work begins. Owner decision (2026-12-24): the site must not say "fixed price", "no retainer" or "no tech knowledge needed" anywhere.
 - No on-page tools. The self-assessment checklist and the repetitive-work cost calculator were removed (owner, 2026-12-23: the calculator read as gimmicky). The Examples page shows scenarios and one demonstration workflow instead.
 
 ## Capabilities and Constraints

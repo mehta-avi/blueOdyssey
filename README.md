@@ -44,7 +44,7 @@ Open items in the code are marked `TODO(...)`. Search for `TODO(` to find them a
 **Conversion**
 - [ ] Connect the contact form: set `data-endpoint` on `#form` in `contact.html` to the form service URL, then send a test inquiry and confirm it arrives.
 - [ ] Add the booking link: set `data-booking-url` on `#booking` to the scheduling page (for example Cal.com or Calendly).
-- [ ] State whether the Growth Assessment is free, or its scope and price if paid (`TODO(offer)` in the contact section).
+- [x] State whether the Growth Assessment is free: it is a free 30-minute call (stated on `contact.html` and in the How we work FAQ). Reply time stated: within one business day.
 
 **Analytics**
 - [ ] Add the analytics snippet in `<head>` of every page. `main.js` sends events to `window.plausible` and/or `window.dataLayer` (GTM/GA4) when either is present, on every page:
