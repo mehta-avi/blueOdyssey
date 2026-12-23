@@ -23,7 +23,7 @@ document.addEventListener("click", e => {
   if (el.dataset.track) track("CTA Click", { cta: el.dataset.cta || el.dataset.track, text: words(el) });
   else if (el.matches("a[href$='contact.html'], a[href*='contact.html#']")) track("CTA Click", { cta: el.closest("nav, footer") ? "nav" : "link", text: words(el) });
   if (el.dataset.track === "booking") track("Booking Click");
-  const service = el.matches("a[href]") && !el.closest("nav, footer, .crumbs") && serviceOf(el);
+  const service = el.matches("a[href]") && !el.closest("nav, footer") && serviceOf(el);
   if (service) track("Service Interest", { service, action: "click" });
 });
 
@@ -52,6 +52,17 @@ if (header && art?.matches(".hero, .page-hero")) {
   addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(setSolid); } }, { passive: true });
   setSolid();
 }
+/* Past the fold the header tucks away while reading down and returns
+   on any upward scroll.                                                */
+if (header) {
+  let lastY = scrollY, busy = false;
+  const tuck = () => {
+    busy = false;
+    const y = scrollY, d = y - lastY;
+    if (Math.abs(d) > 6 || y < 160) { header.classList.toggle("tuck", d > 0 && y > 160); lastY = y; }
+  };
+  addEventListener("scroll", () => { if (!busy) { busy = true; requestAnimationFrame(tuck); } }, { passive: true });
+}
 if (header) {
   const fit = () => { if (!header.classList.contains("open")) root.style.setProperty("--top-h", `${header.offsetHeight}px`); };
   fit();
@@ -60,10 +71,25 @@ if (header) {
 
 /* ---- Menu ---------------------------------------------------------- */
 if (header && menu) {
-  const toggle = open => { header.classList.toggle("open", open); menu.setAttribute("aria-expanded", open); menu.textContent = open ? "Close" : "Menu"; };
+  const nav = $("#nav");
+  const toggle = open => {
+    header.classList.toggle("open", open); menu.setAttribute("aria-expanded", open); menu.textContent = open ? "Close" : "Menu";
+    document.body.style.overflow = open ? "hidden" : "";
+    if (open) nav?.querySelector("a")?.focus({ preventScroll: true });
+  };
   menu.addEventListener("click", () => toggle(!header.classList.contains("open")));
-  $("#nav")?.addEventListener("click", e => { if (e.target.closest("a")) toggle(false); });
-  addEventListener("keydown", e => { if (e.key === "Escape" && header.classList.contains("open")) { toggle(false); menu.focus(); } });
+  nav?.addEventListener("click", e => { if (e.target.closest("a")) toggle(false); });
+  addEventListener("keydown", e => {
+    if (!header.classList.contains("open")) return;
+    if (e.key === "Escape") { toggle(false); menu.focus(); return; }
+    if (e.key !== "Tab") return;
+    /* focus stays inside the open sheet: brand, nav links, Close */
+    const items = [$(".brand"), ...nav.querySelectorAll("a"), menu].filter(Boolean);
+    const i = items.indexOf(document.activeElement), n = items.length;
+    e.preventDefault();
+    items[(i + (e.shiftKey ? -1 : 1) + n) % n].focus();
+  });
+  matchMedia("(min-width:1001px)").addEventListener("change", m => { if (m.matches) toggle(false); });
 }
 
 /* ---- Scenarios ----------------------------------------------------- */

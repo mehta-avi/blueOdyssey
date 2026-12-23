@@ -50,52 +50,83 @@
 </header>
 
 <main id="main">
-  <section class="page-hero" aria-labelledby="ph-title">
-    <picture class="page-hero-art">
-      <source media="(max-width: 640px)" srcset="../assets/page-services-m.webp" width="780" height="1120">
-      <source type="image/webp" srcset="../assets/page-services-1280.webp 1280w, ../assets/page-services-1920.webp 1920w" sizes="100vw" width="1920" height="914">
-      <img src="../assets/hero.jpg" alt="" width="2880" height="1800" fetchpriority="high" decoding="async">
-    </picture>
-    <div class="page-hero-text wrap">
-      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li><a href="index.html">Services</a></li><li aria-current="page">AI &amp; Technology</li></ol></nav>
+  <section class="svc-hero wrap" aria-labelledby="ph-title">
+    <div class="svc-hero-text">
       <h1 id="ph-title">AI &amp; Technology Implementation</h1>
-      <p class="page-hero-lede">AI where it saves time or improves decisions, inside your existing systems.</p>
+      <p class="svc-lede">AI where it saves time or improves decisions, inside your existing systems.</p>
+      <ol class="svc-index" aria-label="What we build">
+        <li><a href="#group-1"><span class="svc-n" aria-hidden="true">01</span>Knowing where to start</a></li>
+        <li><a href="#group-2"><span class="svc-n" aria-hidden="true">02</span>Putting AI to work</a></li>
+        <li><a href="#group-3"><span class="svc-n" aria-hidden="true">03</span>Keeping it accurate and safe</a></li>
+      </ol>
     </div>
+    <picture class="svc-art">
+      <source media="(max-width: 760px)" srcset="../assets/quartet-ai-strip.webp" width="1200" height="700">
+      <img src="../assets/quartet-ai-1200.webp" srcset="../assets/quartet-ai-600.webp 600w, ../assets/quartet-ai-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 40vw" alt="" width="1200" height="2000" fetchpriority="high" decoding="async">
+    </picture>
   </section>
 
-
-  <section class="fixes-sec wrap" aria-labelledby="fixes-title">
-    <div class="sec-head">
-      <h2 id="fixes-title">AI only counts when it creates business value.</h2>
-    </div>
+  <section class="svc-spread wrap" aria-labelledby="fixes-title">
+    <h2 id="fixes-title" class="visually-hidden">What we build</h2>
     <!-- TODO(scope): only list services Blue Odyssey can genuinely deliver today; mark developing capabilities as areas of focus. -->
-    <div class="fix-key" aria-hidden="true"><div class="fix-key-row two"><span>Problem</span><span>What we build</span></div></div>
-    <div class="cluster">
-      <h3 id="group-1">Knowing where to start</h3>
-      <ul class="fixes two" aria-labelledby="group-1">
-        <li><p class="fix-problem"><span class="k">Problem: </span>Uncertainty about where to use AI</p><p class="fix-build"><span class="k">What we build: </span>AI opportunity assessment</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Too many AI tools and subscriptions</p><p class="fix-build"><span class="k">What we build: </span>Technology evaluation and consolidation</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Lack of technical expertise</p><p class="fix-build"><span class="k">What we build: </span>End-to-end implementation</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Technology investments without measurable results</p><p class="fix-build"><span class="k">What we build: </span>ROI evaluation and performance measurement</p></li>
-      </ul>
-    </div>
-    <div class="cluster">
-      <h3 id="group-2">Putting AI to work</h3>
-      <ul class="fixes two" aria-labelledby="group-2">
-        <li><p class="fix-problem"><span class="k">Problem: </span>Tools not connected to business systems</p><p class="fix-build"><span class="k">What we build: </span>Custom integration</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Information scattered across departments</p><p class="fix-build"><span class="k">What we build: </span>Centralized knowledge systems</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Time-consuming document processing</p><p class="fix-build"><span class="k">What we build: </span>Intelligent document automation</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Low employee adoption</p><p class="fix-build"><span class="k">What we build: </span>Training and adoption programs</p></li>
-      </ul>
-    </div>
-    <div class="cluster">
-      <h3 id="group-3">Keeping it accurate and safe</h3>
-      <ul class="fixes two" aria-labelledby="group-3">
-        <li><p class="fix-problem"><span class="k">Problem: </span>Generic AI outputs</p><p class="fix-build"><span class="k">What we build: </span>Business-specific AI assistants</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Inaccurate AI responses</p><p class="fix-build"><span class="k">What we build: </span>Validation and human oversight</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Sensitive data concerns</p><p class="fix-build"><span class="k">What we build: </span>Appropriate access and data-governance controls</p></li>
-      </ul>
-    </div>
+    <section class="svc-group" aria-labelledby="group-1">
+      <h3 id="group-1"><span class="svc-n" aria-hidden="true">01</span>Knowing where to start</h3>
+      <div class="svc-body">
+        <ul class="svc-builds">
+          <li>AI opportunity assessment</li>
+          <li>Technology evaluation and consolidation</li>
+          <li>End-to-end implementation</li>
+          <li>ROI evaluation and performance measurement</li>
+        </ul>
+        <details class="svc-why">
+          <summary>See the problems this solves</summary>
+          <ul class="svc-pairs">
+            <li><span class="svc-pb">AI opportunity assessment</span> <span class="svc-p">Uncertainty about where to use AI</span></li>
+            <li><span class="svc-pb">Technology evaluation and consolidation</span> <span class="svc-p">Too many AI tools and subscriptions</span></li>
+            <li><span class="svc-pb">End-to-end implementation</span> <span class="svc-p">Lack of technical expertise</span></li>
+            <li><span class="svc-pb">ROI evaluation and performance measurement</span> <span class="svc-p">Technology investments without measurable results</span></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+    <section class="svc-group" aria-labelledby="group-2">
+      <h3 id="group-2"><span class="svc-n" aria-hidden="true">02</span>Putting AI to work</h3>
+      <div class="svc-body">
+        <ul class="svc-builds">
+          <li>Custom integration</li>
+          <li>Centralized knowledge systems</li>
+          <li>Intelligent document automation</li>
+          <li>Training and adoption programs</li>
+        </ul>
+        <details class="svc-why">
+          <summary>See the problems this solves</summary>
+          <ul class="svc-pairs">
+            <li><span class="svc-pb">Custom integration</span> <span class="svc-p">Tools not connected to business systems</span></li>
+            <li><span class="svc-pb">Centralized knowledge systems</span> <span class="svc-p">Information scattered across departments</span></li>
+            <li><span class="svc-pb">Intelligent document automation</span> <span class="svc-p">Time-consuming document processing</span></li>
+            <li><span class="svc-pb">Training and adoption programs</span> <span class="svc-p">Low employee adoption</span></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+    <section class="svc-group" aria-labelledby="group-3">
+      <h3 id="group-3"><span class="svc-n" aria-hidden="true">03</span>Keeping it accurate and safe</h3>
+      <div class="svc-body">
+        <ul class="svc-builds">
+          <li>Business-specific AI assistants</li>
+          <li>Validation and human oversight</li>
+          <li>Appropriate access and data-governance controls</li>
+        </ul>
+        <details class="svc-why">
+          <summary>See the problems this solves</summary>
+          <ul class="svc-pairs">
+            <li><span class="svc-pb">Business-specific AI assistants</span> <span class="svc-p">Generic AI outputs</span></li>
+            <li><span class="svc-pb">Validation and human oversight</span> <span class="svc-p">Inaccurate AI responses</span></li>
+            <li><span class="svc-pb">Appropriate access and data-governance controls</span> <span class="svc-p">Sensitive data concerns</span></li>
+          </ul>
+        </details>
+      </div>
+    </section>
   </section>
 
   <p class="method-line wrap">Every engagement follows the same four stages. <a class="line" href="../how-we-work.html">See how we work</a></p>

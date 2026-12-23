@@ -50,62 +50,106 @@
 </header>
 
 <main id="main">
-  <section class="page-hero" aria-labelledby="ph-title">
-    <picture class="page-hero-art">
-      <source media="(max-width: 640px)" srcset="../assets/page-services-m.webp" width="780" height="1120">
-      <source type="image/webp" srcset="../assets/page-services-1280.webp 1280w, ../assets/page-services-1920.webp 1920w" sizes="100vw" width="1920" height="914">
-      <img src="../assets/hero.jpg" alt="" width="2880" height="1800" fetchpriority="high" decoding="async">
-    </picture>
-    <div class="page-hero-text wrap">
-      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li><a href="index.html">Services</a></li><li aria-current="page">Operations</li></ol></nav>
+  <section class="svc-hero wrap" aria-labelledby="ph-title">
+    <div class="svc-hero-text">
       <h1 id="ph-title">Operations &amp; Business Efficiency</h1>
-      <p class="page-hero-lede">Grow the business without its operating costs growing at the same rate.</p>
+      <p class="svc-lede">Grow the business without its operating costs growing at the same rate.</p>
+      <ol class="svc-index" aria-label="What we build">
+        <li><a href="#group-1"><span class="svc-n" aria-hidden="true">01</span>Manual work and disconnected systems</a></li>
+        <li><a href="#group-2"><span class="svc-n" aria-hidden="true">02</span>Quotes, stock and cash</a></li>
+        <li><a href="#group-3"><span class="svc-n" aria-hidden="true">03</span>People, knowledge and service</a></li>
+        <li><a href="#group-4"><span class="svc-n" aria-hidden="true">04</span>Control and capacity</a></li>
+      </ol>
     </div>
+    <picture class="svc-art">
+      <source media="(max-width: 760px)" srcset="../assets/quartet-ops-strip.webp" width="1200" height="700">
+      <img src="../assets/quartet-ops-1200.webp" srcset="../assets/quartet-ops-600.webp 600w, ../assets/quartet-ops-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 40vw" alt="" width="1200" height="2000" fetchpriority="high" decoding="async">
+    </picture>
   </section>
 
-
-  <section class="fixes-sec wrap" aria-labelledby="fixes-title">
-    <div class="sec-head">
-      <h2 id="fixes-title">Growth shouldn’t create more complexity.</h2>
-    </div>
+  <section class="svc-spread wrap" aria-labelledby="fixes-title">
+    <h2 id="fixes-title" class="visually-hidden">What we build</h2>
     <!-- TODO(scope): only list services Blue Odyssey can genuinely deliver today; mark developing capabilities as areas of focus. -->
-    <div class="fix-key" aria-hidden="true"><div class="fix-key-row"><span>Problem</span><span>What we build</span><span>Desired outcome</span></div></div>
-    <div class="cluster">
-      <h3 id="group-1">Manual work and disconnected systems</h3>
-      <ul class="fixes" aria-labelledby="group-1">
-        <li><p class="fix-problem"><span class="k">Problem: </span>Repetitive administrative work</p><p class="fix-build"><span class="k">What we build: </span>Workflow automation</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Less manual work</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Disconnected software</p><p class="fix-build"><span class="k">What we build: </span>System integration</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Connected operations</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Spreadsheet dependency</p><p class="fix-build"><span class="k">What we build: </span>Centralized databases and management platforms</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Better visibility</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Duplicate entries and errors</p><p class="fix-build"><span class="k">What we build: </span>Automated validation and data processing</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Improved accuracy</p></li>
-      </ul>
-    </div>
-    <div class="cluster">
-      <h3 id="group-2">Quotes, stock and cash</h3>
-      <ul class="fixes" aria-labelledby="group-2">
-        <li><p class="fix-problem"><span class="k">Problem: </span>Slow quotations</p><p class="fix-build"><span class="k">What we build: </span>Intelligent quotation workflows</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Faster sales cycles</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Inventory discrepancies</p><p class="fix-build"><span class="k">What we build: </span>Integrated inventory tracking and alerts</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Better inventory control</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Delayed invoicing</p><p class="fix-build"><span class="k">What we build: </span>Automated invoice preparation and approvals</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Faster billing</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Outstanding receivables</p><p class="fix-build"><span class="k">What we build: </span>Payment monitoring and follow-ups</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Better collections visibility</p></li>
-      </ul>
-    </div>
-    <div class="cluster">
-      <h3 id="group-3">People, knowledge and service</h3>
-      <ul class="fixes" aria-labelledby="group-3">
-        <li><p class="fix-problem"><span class="k">Problem: </span>Owner dependency</p><p class="fix-build"><span class="k">What we build: </span>Process standardization and delegation systems</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Greater independence</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Employee dependency</p><p class="fix-build"><span class="k">What we build: </span>Digital SOPs and knowledge bases</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Business continuity</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Poor internal communication</p><p class="fix-build"><span class="k">What we build: </span>Centralized information and notifications</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Better collaboration</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Inefficient customer service</p><p class="fix-build"><span class="k">What we build: </span>AI-assisted support and escalation</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Faster responses</p></li>
-      </ul>
-    </div>
-    <div class="cluster">
-      <h3 id="group-4">Control and capacity</h3>
-      <ul class="fixes" aria-labelledby="group-4">
-        <li><p class="fix-problem"><span class="k">Problem: </span>Poor project tracking</p><p class="fix-build"><span class="k">What we build: </span>Project-management workflows</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Better delivery</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Lack of accountability</p><p class="fix-build"><span class="k">What we build: </span>KPI dashboards and task ownership</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Improved performance</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>High overhead</p><p class="fix-build"><span class="k">What we build: </span>Process and resource optimization</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Improved margins</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Difficulty scaling</p><p class="fix-build"><span class="k">What we build: </span>Standardized, repeatable systems</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Greater capacity</p></li>
-      </ul>
-    </div>
+    <section class="svc-group" aria-labelledby="group-1">
+      <h3 id="group-1"><span class="svc-n" aria-hidden="true">01</span>Manual work and disconnected systems</h3>
+      <div class="svc-body">
+        <ul class="svc-builds">
+          <li>Workflow automation</li>
+          <li>System integration</li>
+          <li>Centralized databases and management platforms</li>
+          <li>Automated validation and data processing</li>
+        </ul>
+        <details class="svc-why">
+          <summary>See the problems this solves</summary>
+          <ul class="svc-pairs">
+            <li><span class="svc-pb">Workflow automation</span> <span class="svc-p">Repetitive administrative work</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> Less manual work</span></li>
+            <li><span class="svc-pb">System integration</span> <span class="svc-p">Disconnected software</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> Connected operations</span></li>
+            <li><span class="svc-pb">Centralized databases and management platforms</span> <span class="svc-p">Spreadsheet dependency</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> Better visibility</span></li>
+            <li><span class="svc-pb">Automated validation and data processing</span> <span class="svc-p">Duplicate entries and errors</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> Improved accuracy</span></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+    <section class="svc-group" aria-labelledby="group-2">
+      <h3 id="group-2"><span class="svc-n" aria-hidden="true">02</span>Quotes, stock and cash</h3>
+      <div class="svc-body">
+        <ul class="svc-builds">
+          <li>Intelligent quotation workflows</li>
+          <li>Integrated inventory tracking and alerts</li>
+          <li>Automated invoice preparation and approvals</li>
+          <li>Payment monitoring and follow-ups</li>
+        </ul>
+        <details class="svc-why">
+          <summary>See the problems this solves</summary>
+          <ul class="svc-pairs">
+            <li><span class="svc-pb">Intelligent quotation workflows</span> <span class="svc-p">Slow quotations</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> Faster sales cycles</span></li>
+            <li><span class="svc-pb">Integrated inventory tracking and alerts</span> <span class="svc-p">Inventory discrepancies</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> Better inventory control</span></li>
+            <li><span class="svc-pb">Automated invoice preparation and approvals</span> <span class="svc-p">Delayed invoicing</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> Faster billing</span></li>
+            <li><span class="svc-pb">Payment monitoring and follow-ups</span> <span class="svc-p">Outstanding receivables</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> Better collections visibility</span></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+    <section class="svc-group" aria-labelledby="group-3">
+      <h3 id="group-3"><span class="svc-n" aria-hidden="true">03</span>People, knowledge and service</h3>
+      <div class="svc-body">
+        <ul class="svc-builds">
+          <li>Process standardization and delegation systems</li>
+          <li>Digital SOPs and knowledge bases</li>
+          <li>Centralized information and notifications</li>
+          <li>AI-assisted support and escalation</li>
+        </ul>
+        <details class="svc-why">
+          <summary>See the problems this solves</summary>
+          <ul class="svc-pairs">
+            <li><span class="svc-pb">Process standardization and delegation systems</span> <span class="svc-p">Owner dependency</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> Greater independence</span></li>
+            <li><span class="svc-pb">Digital SOPs and knowledge bases</span> <span class="svc-p">Employee dependency</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> Business continuity</span></li>
+            <li><span class="svc-pb">Centralized information and notifications</span> <span class="svc-p">Poor internal communication</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> Better collaboration</span></li>
+            <li><span class="svc-pb">AI-assisted support and escalation</span> <span class="svc-p">Inefficient customer service</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> Faster responses</span></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+    <section class="svc-group" aria-labelledby="group-4">
+      <h3 id="group-4"><span class="svc-n" aria-hidden="true">04</span>Control and capacity</h3>
+      <div class="svc-body">
+        <ul class="svc-builds">
+          <li>Project-management workflows</li>
+          <li>KPI dashboards and task ownership</li>
+          <li>Process and resource optimization</li>
+          <li>Standardized, repeatable systems</li>
+        </ul>
+        <details class="svc-why">
+          <summary>See the problems this solves</summary>
+          <ul class="svc-pairs">
+            <li><span class="svc-pb">Project-management workflows</span> <span class="svc-p">Poor project tracking</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> Better delivery</span></li>
+            <li><span class="svc-pb">KPI dashboards and task ownership</span> <span class="svc-p">Lack of accountability</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> Improved performance</span></li>
+            <li><span class="svc-pb">Process and resource optimization</span> <span class="svc-p">High overhead</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> Improved margins</span></li>
+            <li><span class="svc-pb">Standardized, repeatable systems</span> <span class="svc-p">Difficulty scaling</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> Greater capacity</span></li>
+          </ul>
+        </details>
+      </div>
+    </section>
   </section>
 
   <p class="method-line wrap">Every engagement follows the same four stages. <a class="line" href="../how-we-work.html">See how we work</a></p>

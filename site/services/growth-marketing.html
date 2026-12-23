@@ -50,60 +50,102 @@
 </header>
 
 <main id="main">
-  <section class="page-hero" aria-labelledby="ph-title">
-    <picture class="page-hero-art">
-      <source media="(max-width: 640px)" srcset="../assets/page-services-m.webp" width="780" height="1120">
-      <source type="image/webp" srcset="../assets/page-services-1280.webp 1280w, ../assets/page-services-1920.webp 1920w" sizes="100vw" width="1920" height="914">
-      <img src="../assets/hero.jpg" alt="" width="2880" height="1800" fetchpriority="high" decoding="async">
-    </picture>
-    <div class="page-hero-text wrap">
-      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li><a href="index.html">Services</a></li><li aria-current="page">Growth &amp; Marketing</li></ol></nav>
+  <section class="svc-hero wrap" aria-labelledby="ph-title">
+    <div class="svc-hero-text">
       <h1 id="ph-title">Business Growth &amp; Marketing</h1>
-      <p class="page-hero-lede">Marketing spend turned into measurable business growth.</p>
+      <p class="svc-lede">Marketing spend turned into measurable business growth.</p>
+      <ol class="svc-index" aria-label="What we build">
+        <li><a href="#group-1"><span class="svc-n" aria-hidden="true">01</span>Winning and converting leads</a></li>
+        <li><a href="#group-2"><span class="svc-n" aria-hidden="true">02</span>Strategy and positioning</a></li>
+        <li><a href="#group-3"><span class="svc-n" aria-hidden="true">03</span>Content and campaigns</a></li>
+        <li><a href="#group-4"><span class="svc-n" aria-hidden="true">04</span>Customers and pipeline</a></li>
+      </ol>
     </div>
+    <picture class="svc-art">
+      <source media="(max-width: 760px)" srcset="../assets/quartet-growth-strip.webp" width="1200" height="700">
+      <img src="../assets/quartet-growth-1200.webp" srcset="../assets/quartet-growth-600.webp 600w, ../assets/quartet-growth-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 40vw" alt="" width="1200" height="2000" fetchpriority="high" decoding="async">
+    </picture>
   </section>
 
-
-  <section class="fixes-sec wrap" aria-labelledby="fixes-title">
-    <div class="sec-head">
-      <h2 id="fixes-title">Make every marketing investment work harder.</h2>
-    </div>
+  <section class="svc-spread wrap" aria-labelledby="fixes-title">
+    <h2 id="fixes-title" class="visually-hidden">What we build</h2>
     <!-- TODO(scope): only list services Blue Odyssey can genuinely deliver today; mark developing capabilities as areas of focus. -->
-    <div class="fix-key" aria-hidden="true"><div class="fix-key-row"><span>Problem</span><span>What we build</span><span>Desired outcome</span></div></div>
-    <div class="cluster">
-      <h3 id="group-1">Winning and converting leads</h3>
-      <ul class="fixes" aria-labelledby="group-1">
-        <li><p class="fix-problem"><span class="k">Problem: </span>Inconsistent lead generation</p><p class="fix-build"><span class="k">What we build: </span>Lead-generation strategy and targeted campaigns</p><p class="fix-outcome"><span class="k">Desired outcome: </span>More consistent sales opportunities</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Low lead conversion</p><p class="fix-build"><span class="k">What we build: </span>CRM workflows, lead scoring and follow-up automation</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Higher conversion</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Missed enquiries</p><p class="fix-build"><span class="k">What we build: </span>Intelligent enquiry management and routing</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Fewer lost opportunities</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Poor website conversion</p><p class="fix-build"><span class="k">What we build: </span>User-journey and conversion optimization</p><p class="fix-outcome"><span class="k">Desired outcome: </span>More qualified enquiries</p></li>
-      </ul>
-    </div>
-    <div class="cluster">
-      <h3 id="group-2">Strategy and positioning</h3>
-      <ul class="fixes" aria-labelledby="group-2">
-        <li><p class="fix-problem"><span class="k">Problem: </span>Poor marketing strategy</p><p class="fix-build"><span class="k">What we build: </span>Customer segmentation and channel strategy</p><p class="fix-outcome"><span class="k">Desired outcome: </span>More effective marketing</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>High customer acquisition costs</p><p class="fix-build"><span class="k">What we build: </span>Campaign optimization and attribution</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Improved marketing efficiency</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Weak differentiation</p><p class="fix-build"><span class="k">What we build: </span>Brand positioning and competitor analysis</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Stronger market position</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Limited market research</p><p class="fix-build"><span class="k">What we build: </span>Market and competitor intelligence</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Better strategic decisions</p></li>
-      </ul>
-    </div>
-    <div class="cluster">
-      <h3 id="group-3">Content and campaigns</h3>
-      <ul class="fixes" aria-labelledby="group-3">
-        <li><p class="fix-problem"><span class="k">Problem: </span>Inconsistent social media</p><p class="fix-build"><span class="k">What we build: </span>AI-assisted content workflows and scheduling</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Consistent brand presence</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Expensive content production</p><p class="fix-build"><span class="k">What we build: </span>AI-enabled creative workflows</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Lower production effort</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Limited personalization</p><p class="fix-build"><span class="k">What we build: </span>Customer segmentation and tailored campaigns</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Greater engagement</p></li>
-      </ul>
-    </div>
-    <div class="cluster">
-      <h3 id="group-4">Customers and pipeline</h3>
-      <ul class="fixes" aria-labelledby="group-4">
-        <li><p class="fix-problem"><span class="k">Problem: </span>Weak retention</p><p class="fix-build"><span class="k">What we build: </span>Automated lifecycle marketing</p><p class="fix-outcome"><span class="k">Desired outcome: </span>More repeat purchases</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Underused customer database</p><p class="fix-build"><span class="k">What we build: </span>CRM reactivation campaigns</p><p class="fix-outcome"><span class="k">Desired outcome: </span>More value from existing relationships</p></li>
-        <li><p class="fix-problem"><span class="k">Problem: </span>Poor sales visibility</p><p class="fix-build"><span class="k">What we build: </span>Pipeline and performance dashboards</p><p class="fix-outcome"><span class="k">Desired outcome: </span>Better forecasting</p></li>
-      </ul>
-    </div>
+    <section class="svc-group" aria-labelledby="group-1">
+      <h3 id="group-1"><span class="svc-n" aria-hidden="true">01</span>Winning and converting leads</h3>
+      <div class="svc-body">
+        <ul class="svc-builds">
+          <li>Lead-generation strategy and targeted campaigns</li>
+          <li>CRM workflows, lead scoring and follow-up automation</li>
+          <li>Intelligent enquiry management and routing</li>
+          <li>User-journey and conversion optimization</li>
+        </ul>
+        <details class="svc-why">
+          <summary>See the problems this solves</summary>
+          <ul class="svc-pairs">
+            <li><span class="svc-pb">Lead-generation strategy and targeted campaigns</span> <span class="svc-p">Inconsistent lead generation</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> More consistent sales opportunities</span></li>
+            <li><span class="svc-pb">CRM workflows, lead scoring and follow-up automation</span> <span class="svc-p">Low lead conversion</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> Higher conversion</span></li>
+            <li><span class="svc-pb">Intelligent enquiry management and routing</span> <span class="svc-p">Missed enquiries</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> Fewer lost opportunities</span></li>
+            <li><span class="svc-pb">User-journey and conversion optimization</span> <span class="svc-p">Poor website conversion</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> More qualified enquiries</span></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+    <section class="svc-group" aria-labelledby="group-2">
+      <h3 id="group-2"><span class="svc-n" aria-hidden="true">02</span>Strategy and positioning</h3>
+      <div class="svc-body">
+        <ul class="svc-builds">
+          <li>Customer segmentation and channel strategy</li>
+          <li>Campaign optimization and attribution</li>
+          <li>Brand positioning and competitor analysis</li>
+          <li>Market and competitor intelligence</li>
+        </ul>
+        <details class="svc-why">
+          <summary>See the problems this solves</summary>
+          <ul class="svc-pairs">
+            <li><span class="svc-pb">Customer segmentation and channel strategy</span> <span class="svc-p">Poor marketing strategy</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> More effective marketing</span></li>
+            <li><span class="svc-pb">Campaign optimization and attribution</span> <span class="svc-p">High customer acquisition costs</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> Improved marketing efficiency</span></li>
+            <li><span class="svc-pb">Brand positioning and competitor analysis</span> <span class="svc-p">Weak differentiation</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> Stronger market position</span></li>
+            <li><span class="svc-pb">Market and competitor intelligence</span> <span class="svc-p">Limited market research</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> Better strategic decisions</span></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+    <section class="svc-group" aria-labelledby="group-3">
+      <h3 id="group-3"><span class="svc-n" aria-hidden="true">03</span>Content and campaigns</h3>
+      <div class="svc-body">
+        <ul class="svc-builds">
+          <li>AI-assisted content workflows and scheduling</li>
+          <li>AI-enabled creative workflows</li>
+          <li>Customer segmentation and tailored campaigns</li>
+        </ul>
+        <details class="svc-why">
+          <summary>See the problems this solves</summary>
+          <ul class="svc-pairs">
+            <li><span class="svc-pb">AI-assisted content workflows and scheduling</span> <span class="svc-p">Inconsistent social media</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> Consistent brand presence</span></li>
+            <li><span class="svc-pb">AI-enabled creative workflows</span> <span class="svc-p">Expensive content production</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> Lower production effort</span></li>
+            <li><span class="svc-pb">Customer segmentation and tailored campaigns</span> <span class="svc-p">Limited personalization</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> Greater engagement</span></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+    <section class="svc-group" aria-labelledby="group-4">
+      <h3 id="group-4"><span class="svc-n" aria-hidden="true">04</span>Customers and pipeline</h3>
+      <div class="svc-body">
+        <ul class="svc-builds">
+          <li>Automated lifecycle marketing</li>
+          <li>CRM reactivation campaigns</li>
+          <li>Pipeline and performance dashboards</li>
+        </ul>
+        <details class="svc-why">
+          <summary>See the problems this solves</summary>
+          <ul class="svc-pairs">
+            <li><span class="svc-pb">Automated lifecycle marketing</span> <span class="svc-p">Weak retention</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> More repeat purchases</span></li>
+            <li><span class="svc-pb">CRM reactivation campaigns</span> <span class="svc-p">Underused customer database</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> More value from existing relationships</span></li>
+            <li><span class="svc-pb">Pipeline and performance dashboards</span> <span class="svc-p">Poor sales visibility</span> <span class="svc-o"><span class="svc-arrow" aria-hidden="true">→</span><span class="visually-hidden">leads to</span> Better forecasting</span></li>
+          </ul>
+        </details>
+      </div>
+    </section>
   </section>
 
   <p class="method-line wrap">Every engagement follows the same four stages. <a class="line" href="../how-we-work.html">See how we work</a></p>
